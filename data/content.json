@@ -1692,22 +1692,8 @@
         "photographer": "Simon Kadula"
       }
     ],
-    "pitch_returns_note": "Returns as of October 30, 2026",
+    "pitch_returns_note": "Returns as of November 30, 2026",
     "pitch_highlights": [
-      {
-        "company": "Vertiv Holdings",
-        "ticker": "VRT",
-        "pitch_term": "February 2026",
-        "pitch_price": 178.03,
-        "baseline_price": 172.35,
-        "baseline_date": "2026-02-05",
-        "baseline_type": "February 2026 intraday low",
-        "baseline_source": "https://www.quiverquant.com/stock/VRT/historical-prices/",
-        "return_label": "Return since pitch",
-        "closing_price": 232.5,
-        "closing_date": "2026-10-30",
-        "price_source": "https://stockanalysis.com/stocks/vrt/history/"
-      },
       {
         "company": "Glaukos Corporation",
         "ticker": "GKOS",
@@ -1716,9 +1702,9 @@
         "baseline_date": "2026-03-13",
         "baseline_type": "March 2026 intraday low",
         "baseline_source": "https://www.quiverquant.com/stock/GKOS/historical-prices/",
-        "closing_price": 237.6,
-        "closing_date": "2026-10-30",
-        "price_source": "https://stockanalysis.com/stocks/gkos/history/",
+        "closing_price": 262.21,
+        "closing_date": "2026-11-30",
+        "price_source": "https://finance.yahoo.com/quote/GKOS/history/",
         "return_precision": 2,
         "return_label": "Return since pitch",
         "company_source": "https://www.glaukos.com/about-us/"
@@ -1733,9 +1719,9 @@
         "baseline_type": "March 2026 intraday low",
         "baseline_source": "https://www.quiverquant.com/stock/GO/historical-prices/",
         "return_label": "Return since pitch",
-        "closing_price": 12.93,
-        "closing_date": "2026-10-30",
-        "price_source": "https://stockanalysis.com/stocks/go/history/"
+        "closing_price": 11.53,
+        "closing_date": "2026-11-30",
+        "price_source": "https://stockscan.io/stocks/GO/price-history"
       },
       {
         "company": "Zebra Technologies",
@@ -1748,12 +1734,28 @@
         "baseline_type": "March 2026 intraday low",
         "baseline_source": "https://ca.finance.yahoo.com/quote/ZBRA/history/",
         "return_label": "Return since pitch",
-        "closing_price": 361.26,
-        "closing_date": "2026-10-30",
-        "price_source": "https://stockanalysis.com/stocks/zbra/history/"
+        "closing_price": 329.66,
+        "closing_date": "2026-11-30",
+        "price_source": "https://finance.yahoo.com/quote/ZBRA/"
       }
     ],
-    "pitch_returns_basis": "Calculated from the lowest price during the pitch month; not actual fund returns."
+    "pitch_returns_basis": "Calculated from the lowest price during the pitch month; not actual fund returns.",
+    "pitch_archive": [
+      {
+        "company": "Vertiv Holdings",
+        "ticker": "VRT",
+        "pitch_term": "February 2026",
+        "pitch_price": 178.03,
+        "baseline_price": 172.35,
+        "baseline_date": "2026-02-05",
+        "baseline_type": "February 2026 intraday low",
+        "baseline_source": "https://www.quiverquant.com/stock/VRT/historical-prices/",
+        "return_label": "Return since pitch",
+        "closing_price": 187.74,
+        "closing_date": "2026-11-30",
+        "price_source": "https://makkler.com/labs/markets/symbol/vrt/history"
+      }
+    ]
   },
   "recruitment": {
     "title": "Fall 2026 Recruitment",
