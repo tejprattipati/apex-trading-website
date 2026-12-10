@@ -138,13 +138,16 @@ def placement():
 
 def pitch_highlights():
     entries=D['prospective_members'].get('pitch_highlights',[])
-    if not entries:return ''
-    rows=''
-    for p in entries:
-        gain=p['return_percent'] if 'return_percent' in p else (p['closing_price']/(p['baseline_price'] if 'baseline_price' in p else p['pitch_price'])-1)*100
-        precision=p.get('return_precision',1)
-        rows+=f'''<article class="pitch-result"><div><p class="pitch-ticker">{e(p['ticker'])} <span>· {e(p['pitch_term'])}</span></p><h4>{e(p['company'])}</h4></div><div><strong>{gain:+.{precision}f}%</strong><p>{e(p.get('return_label','Price return since pitch'))}</p></div></article>'''
-    return f'''<div class="pitch-highlights"><p class="eyebrow">Selected pitch highlights</p>{rows}</div>'''
+    sections=''
+    for group,title in [('recent','Recent pitches'),('selected','Selected pitch highlights')]:
+        rows=''
+        for p in entries:
+            if p.get('highlight_group','recent') != group: continue
+            gain=p['return_percent'] if 'return_percent' in p else (p['closing_price']/(p['baseline_price'] if 'baseline_price' in p else p['pitch_price'])-1)*100
+            precision=p.get('return_precision',1)
+            rows+=f'''<article class="pitch-result"><div><p class="pitch-ticker">{e(p['ticker'])} <span>· {e(p['pitch_term'])}</span></p><h4>{e(p['company'])}</h4></div><div><strong>{gain:+.{precision}f}%</strong><p>{e(p.get('return_label','Return since pitch'))}</p></div></article>'''
+        if rows: sections+=f'''<div class="pitch-highlights"><p class="eyebrow">{title}</p>{rows}</div>'''
+    return sections
 
 def prospective(show_fund_examples=False):
     sectors=''.join(f'<article class="sector-card"><div class="sector-card-image">{image(s["image"],s["alt"])}<span>0{i+1}</span></div><h3>{e(s["name"])}</h3></article>' for i,s in enumerate(D['prospective_members']['sector_cards']))

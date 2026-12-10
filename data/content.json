@@ -1196,6 +1196,7 @@
         "Citi IBD",
         "UBS IBD",
         "Barclays IBD",
+        "Houlihan Lokey",
         "FT Partners",
         "Jefferies IBD (x3)",
         "Raymond James IBD",
@@ -1515,7 +1516,8 @@
         "closing_date": "2026-12-09",
         "price_source": "https://finance.yahoo.com/quote/PLTR/history/",
         "return_precision": 2,
-        "return_label": "Return since pitch"
+        "return_label": "Return since pitch",
+        "highlight_group": "selected"
       },
       {
         "company": "Glaukos Corporation",
@@ -1530,7 +1532,8 @@
         "price_source": "https://finance.yahoo.com/quote/GKOS/history/",
         "return_precision": 2,
         "return_label": "Return since pitch",
-        "company_source": "https://www.glaukos.com/about-us/"
+        "company_source": "https://www.glaukos.com/about-us/",
+        "highlight_group": "recent"
       },
       {
         "company": "Grocery Outlet Holding",
@@ -1544,7 +1547,8 @@
         "return_label": "Return since pitch",
         "closing_price": 11.42,
         "closing_date": "2026-12-09",
-        "price_source": "https://wallstreetnumbers.com/stocks/go/price"
+        "price_source": "https://wallstreetnumbers.com/stocks/go/price",
+        "highlight_group": "recent"
       },
       {
         "company": "Zebra Technologies",
@@ -1559,7 +1563,24 @@
         "return_label": "Return since pitch",
         "closing_price": 323.46,
         "closing_date": "2026-12-09",
-        "price_source": "https://chartexchange.com/symbol/nasdaq-zbra/historical/"
+        "price_source": "https://chartexchange.com/symbol/nasdaq-zbra/historical/",
+        "highlight_group": "recent"
+      },
+      {
+        "company": "Unity Software",
+        "ticker": "U",
+        "pitch_term": "February 2025",
+        "pitch_provenance": "Pitch month supplied by ATG.",
+        "baseline_price": 19.06,
+        "baseline_date": null,
+        "baseline_type": "February 2025 intraday low",
+        "baseline_source": "https://stockscan.io/stocks/U/price-history",
+        "closing_price": 54.15,
+        "closing_date": "2026-12-09",
+        "price_source": "https://www.quiverquant.com/stock/U/historical-prices/",
+        "return_precision": 2,
+        "return_label": "Return since pitch",
+        "highlight_group": "selected"
       }
     ],
     "pitch_returns_basis": "Calculated from the lowest price during the pitch month; not actual fund returns.",
