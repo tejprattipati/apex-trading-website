@@ -164,3 +164,5 @@
 .subhero:has(+ #executive-board),body:has(.recent-section) main>.subhero{padding-bottom:calc(var(--space-section) * .6)}
 .subhero + #executive-board,body:has(.recent-section) main>.subhero + .section.wrap{padding-top:calc(var(--space-section) * .6)}
 .hero-bottom>span{font-family:var(--serif);font-weight:600;letter-spacing:.01em;line-height:1.2}
+
+.hero-bottom{justify-content:flex-end}
