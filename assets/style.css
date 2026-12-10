@@ -108,3 +108,5 @@
 @media(min-width:1101px){.sector-grid-layout{gap:36px}.fund-summary{gap:28px}.fund-examples{border-left:1px solid #788fa5;padding-left:20px;min-width:165px}}
 @media(min-width:1101px){.sector-grid-layout{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px 48px}.sector-grid-intro{grid-column:1/-1;max-width:800px}.sector-grid-intro h2 br{display:none}.sector-grid-intro h2 em:before{content:' '}.fund-summary{flex-wrap:wrap;justify-content:center}.fund-visual{flex:1 1 220px}.fund-examples{flex:1 1 165px}}
 @media(max-width:1100px){.fund-summary{flex-wrap:wrap}}
+
+.desk-symbols span{display:flex;align-items:center;justify-content:center;color:transparent;font-size:11px;font-weight:600;letter-spacing:.03em;transition:background .2s,color .2s,border-color .2s}.desk-symbols span:hover,.desk-symbols span:focus-visible{background:var(--silver);border-color:var(--silver);color:var(--navy)}
