@@ -73,3 +73,24 @@
 @media (min-width:981px) and (max-width:1400px){.site-header nav{gap:10px}.site-header nav>a{font-size:11px}}
 
 @media (min-width:1151px){.site-header .nav-interest{display:inline-flex}}
+
+/* A clearer, more tactile member-experience accordion. */
+.experience-layout{align-items:start}
+.experience-list{background:#fff;border:1px solid #d6dee6;padding:28px 32px;box-shadow:0 12px 34px rgba(11,29,51,.05)}
+.experience-list>.eyebrow{margin-bottom:14px}
+.experience-row{border-color:#d8e0e7}
+.experience-row:last-child{border-bottom:0}
+.experience-row summary{padding:20px 0;gap:18px}
+.experience-row summary>span:first-child{font-size:11px;letter-spacing:.1em;min-width:22px}
+.experience-row h3{font-size:27px;transition:color .2s}
+.experience-row summary:hover h3{color:#42627f}
+.experience-row .disclosure{display:grid;place-items:center;flex:none;width:34px;height:34px;border:1px solid #c4d0da;border-radius:50%;font:400 22px/1 var(--sans);transition:transform .2s,background .2s}
+.experience-row[open] .disclosure{background:#e9eff4}
+.experience-row>p{padding:0 40px 24px;font-size:15px;line-height:1.8}
+.experience-row .sector-jump{margin:0 0 24px 40px}
+.experience-row .pitch-highlights{margin-left:40px}
+@media(max-width:760px){.experience-list{padding:20px}.experience-row summary{gap:12px}.experience-row h3{font-size:25px}.experience-row>p{padding:0 0 22px 34px}.experience-row .pitch-highlights,.experience-row .sector-jump{margin-left:34px}.experience-row .disclosure{width:32px;height:32px}}
+
+@media(min-width:1101px){.sector-grid-layout{grid-template-columns:minmax(180px,.85fr) minmax(430px,2.15fr) minmax(180px,.8fr);gap:28px}.sector-card-grid{gap:32px 16px}}
+.fund-summary{justify-self:center;align-self:center;text-align:center;min-width:0;width:100%;padding:20px 10px}.fund-summary .eyebrow{margin-bottom:8px}.fund-summary strong{display:block;font-family:var(--serif);font-size:clamp(3.2rem,5vw,5.2rem);font-weight:500;line-height:1;color:#f3f6f9;white-space:nowrap}.fund-desks{margin-top:30px;border-top:1px solid #788fa5;padding-top:18px}.fund-desks p{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#c5ced8}.desk-symbols{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:180px;margin:16px auto 0}.desk-symbols span{height:22px;border:1px solid #9ab0c5;background:#ffffff12}.desk-symbols span:nth-child(2n){background:#a4bacb45}
+@media(max-width:1100px){.fund-summary{justify-self:center;max-width:370px}.fund-summary strong{font-size:clamp(3.5rem,10vw,5rem)}}
