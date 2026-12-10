@@ -24,7 +24,7 @@ def ext(url, label, cls=''):
 
 def header(page):
     links=''.join(f'<a href="{path}"'+(' aria-current="page"' if path==page else '')+f'>{name}</a>' for path,name in PAGES)
-    forms=ext(INTEREST,'Winter 2027 Interest Form ↗','nav-interest')+ext(APPLICATION,'Application ↗','button small')
+    forms=ext(INTEREST,'W27 Interest Form ↗','button small nav-interest')+ext(APPLICATION,'Application ↗','button small')
     return f'''<a class="skip-link" href="#main">Skip to content</a><header class="site-header">
     <a class="brand" href="index.html" aria-label="Apex Trading Group home"><span class="brand-mark"><img src="{LOGO}" alt="ATG" width="{D['branding']['preferred_white_wordmark']['optimized_width']}" height="{D['branding']['preferred_white_wordmark']['optimized_height']}"></span><span class="brand-name">APEX<br>TRADING GROUP</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span>Menu</span><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><path d="M1 1H15M1 6H15M1 11H15" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></button><nav id="main-nav" aria-label="Main navigation">{links}{forms}</nav></header>'''
@@ -32,9 +32,9 @@ def header(page):
 def footer(page):
     actions=ext(INTEREST,'Stay in the loop <span>↗</span>','button')
     if page=='prospective-members.html':
-        actions=f'''<div class="prospective-actions">{ext(APPLICATION,'<span>View the application</span><span aria-hidden="true">↗</span>','button')}{ext(INTEREST,'<span>Winter 2027 Interest Form</span><span aria-hidden="true">↗</span>','button')}</div>'''
+        actions=f'''<div class="prospective-actions">{ext(APPLICATION,'<span>View the application</span><span aria-hidden="true">↗</span>','button')}{ext(INTEREST,'<span>W27 Interest Form</span><span aria-hidden="true">↗</span>','button')}</div>'''
     return f'''<section class="join-band"><div class="wrap join-inner"><div><p class="eyebrow light">Your next chapter</p><h2>Build your future.<br><em>Find your people.</em></h2></div><div><p>Curious about investing? Get to know ATG.</p>{actions}</div></div></section>
-    <footer class="site-footer"><div class="wrap footer-main"><a class="footer-brand" href="index.html"><img src="{LOGO}" alt="Apex Trading Group" width="150" height="80"><span>Built by students, for students.<br>University of Michigan · Ann Arbor</span></a><div><p class="eyebrow light">Explore</p>{''.join(f'<a href="{path}">{name}</a>' for path,name in PAGES)}</div><div><p class="eyebrow light">Get in touch</p><a href="mailto:atgeboard26@umich.edu">atgeboard26@umich.edu</a>{ext(INSTAGRAM,'Instagram ↗')}{ext(INTEREST,'Winter 2027 Interest Form ↗')}{ext(APPLICATION,'Application ↗')}</div></div><div class="wrap footer-bottom"><span>© 2026 Apex Trading Group</span><span>Est. 2014 — Ann Arbor, MI</span><a href="#top">Back to top ↑</a></div></footer>'''
+    <footer class="site-footer"><div class="wrap footer-main"><a class="footer-brand" href="index.html"><img src="{LOGO}" alt="Apex Trading Group" width="150" height="80"><span>Built by students, for students.<br>University of Michigan · Ann Arbor</span></a><div><p class="eyebrow light">Explore</p>{''.join(f'<a href="{path}">{name}</a>' for path,name in PAGES)}</div><div><p class="eyebrow light">Get in touch</p><a href="mailto:atgeboard26@umich.edu">atgeboard26@umich.edu</a>{ext(INSTAGRAM,'Instagram ↗')}{ext(INTEREST,'W27 Interest Form ↗')}{ext(APPLICATION,'Application ↗')}</div></div><div class="wrap footer-bottom"><span>© 2026 Apex Trading Group</span><span>Est. 2014 — Ann Arbor, MI</span><a href="#top">Back to top ↑</a></div></footer>'''
 
 def stats():
     return '''<section id="at-a-glance" class="stats wrap" aria-label="ATG at a glance"><div><strong>60<span>+</span></strong><p>Active members</p></div><div><strong>150<span>+</span></strong><p>Alumni</p></div><div><strong>$25,000</strong><p>Assets under management</p></div><div><strong>100<span>%</span></strong><p>Full-time placement</p></div></section>'''
@@ -56,7 +56,7 @@ def recruitment(show_interest=True):
         if item.get('alternative_sublabel'): detail += ' · '+item['alternative_sublabel']
         date_markup=f'<time datetime="{date}">{e(item.get("display_date",date))}</time>' if date else '<span class="event-tbd">TBD</span>'
         events+=f'<li class="event">{date_markup}<div><h3>{e(item["title"])}</h3>{f"<p>{e(detail)}</p>" if detail else ""}</div><span class="event-line" aria-hidden="true">—</span></li>'
-    return f'''<section class="section recruitment" id="recruitment"><div class="wrap recruitment-layout"><div class="recruitment-intro"><p class="eyebrow">Winter 2027 / Recruitment</p><h2>Winter 2027<br><em>Recruitment Timeline.</em></h2>{ext(INTEREST,'Winter 2027 Interest Form <span>↗</span>','button dark') if show_interest else ''}</div><ol class="event-list">{events}</ol></div></section>'''
+    return f'''<section class="section recruitment" id="recruitment"><div class="wrap recruitment-layout"><div class="recruitment-intro"><p class="eyebrow">Winter 2027 / Recruitment</p><h2>Winter 2027<br><em>Recruitment Timeline.</em></h2>{ext(INTEREST,'W27 Interest Form <span>↗</span>','button dark') if show_interest else ''}</div><ol class="event-list">{events}</ol></div></section>'''
 
 def gallery():
     photos=''
@@ -131,7 +131,7 @@ def placement():
     tabs+='</div>'
     return subhero('Placement / Our alumni network','Ambition meets<br><em>opportunity.</em>','Our members go on to work at leading firms in finance and beyond. An enduring alumni network connects every new class with the experience of those who came before.')+f'''
     <section class="section wrap"><div class="section-heading"><div><p class="eyebrow">A network that stays with you</p><h2>Where our members<br><em>make their mark.</em></h2></div></div>{logo_grid()}</section>
-    <section class="section recent-section" id="recent-placement"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Recent placement</p><h2>Every class.<br><em>New possibilities.</em></h2></div></div>{tabs}{panels}</div></section>{broader_placements()}'''
+    <section class="section recent-section" id="recent-placement"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Recent placement</p><h2>Every class.<br><em>New possibilities.</em></h2></div></div>{tabs}{panels}</div></section>'''
 
 def pitch_highlights():
     entries=D['prospective_members'].get('pitch_highlights',[])
@@ -152,7 +152,7 @@ def prospective():
     sectors=''.join(f'<article class="sector-card"><div class="sector-card-image">{image(s["image"],s["alt"])}<span>0{i+1}</span></div><h3>{e(s["name"])}</h3></article>' for i,s in enumerate(D['prospective_members']['sector_cards']))
     return subhero('Prospective members','Your curiosity.<br><em>Our collective edge.</em>','The ATG experience connects practical investing, personal mentorship, and a community ready to grow with you.')+f'''
     <section class="section wrap experience-layout"><div><p class="eyebrow">The ATG experience</p><h2>Learn by doing.<br><em>Grow with others.</em></h2><p class="lead">New members join a sector team, develop investment pitches, and build a foundation in finance through our education program. Mentorship, résumé and interview preparation, and networking guidance support each step of recruiting, while club events and the New York Trek bring the experience beyond the classroom.</p></div><div class="experience-list"><p class="eyebrow">New member experience</p>{experiences}</div></section>
-    <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Our investment<br><em>sectors.</em></h2><p>Eight investment desks. Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.</p></div><div class="sector-card-grid">{sectors}</div></div></section>
+    <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Our investment<br><em>sectors.</em></h2><p>Seven investment desks. Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.</p></div><div class="sector-card-grid">{sectors}</div></div></section>
     {recruitment(show_interest=False)}'''
 
 
@@ -186,7 +186,7 @@ DESCRIPTIONS={
  'investment-fund.html':'Explore ATG investment sectors and pitch highlights.',
  'about.html':'Meet the executive board of Apex Trading Group at the University of Michigan.',
  'placement.html':'Explore Apex Trading Group’s alumni network, firm placements, and recent placement for the classes of 2026, 2027, and 2028.',
- 'prospective-members.html':'Discover the ATG new member experience, eight investment sectors, and Winter 2027 recruitment schedule.'}
+ 'prospective-members.html':'Discover the ATG new member experience, seven investment sectors, and Winter 2027 recruitment schedule.'}
 
 def document(page,title,content):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1d33"><title>{title} — Apex Trading Group | University of Michigan</title><meta name="description" content="{e(DESCRIPTIONS.get(page,DESCRIPTIONS['index.html']))}"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v={FAVICON_VERSION}"><link rel="stylesheet" href="assets/fonts/fonts.css?v={FONTS_VERSION}"><link rel="stylesheet" href="assets/style.css?v={STYLE_VERSION}"></head><body id="top">{header(page)}<main id="main">{content}</main>{footer(page)}<script src="assets/main.js?v={SCRIPT_VERSION}" defer></script></body></html>'''

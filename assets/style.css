@@ -65,9 +65,11 @@
 
 #executive-board .person-info>p{font-size:13px}
 @media (min-width:981px) and (max-width:1400px){.site-header{padding-inline:28px;gap:16px}.site-header .brand-name{display:none}.site-header nav{gap:14px}}
-@media (min-width:761px) and (max-width:980px){.site-header .menu-toggle{display:flex;align-items:center;gap:14px;line-height:1;background:none;color:var(--silver);border:0;font-size:12px;text-transform:uppercase;letter-spacing:.1em;padding:10px 0}.menu-toggle svg{display:block;flex:none}.site-header nav{display:none;position:absolute;inset:87px 0 auto;padding:20px 24px 28px;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #7d90a5}.site-header nav.open{display:flex}.site-header nav a{font-size:13px;padding:14px 0}.site-header nav .button{padding:14px 18px;margin-top:15px}.site-header .nav-interest{display:block}}
+@media (min-width:761px) and (max-width:1150px){.site-header .menu-toggle{display:flex;align-items:center;gap:14px;line-height:1;background:none;color:var(--silver);border:0;font-size:12px;text-transform:uppercase;letter-spacing:.1em;padding:10px 0}.menu-toggle svg{display:block;flex:none}.site-header nav{display:none;position:absolute;inset:87px 0 auto;padding:20px 24px 28px;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #7d90a5}.site-header nav.open{display:flex}.site-header nav a{font-size:13px;padding:14px 0}.site-header nav .button{padding:14px 18px;margin-top:15px}.site-header .nav-interest{display:block}}
 
 .event-tbd{font-family:var(--serif);font-size:32px;line-height:1;min-width:70px}
 
 .recruitment .event h3{font-size:17px;line-height:1.4;font-weight:600}
 @media (min-width:981px) and (max-width:1400px){.site-header nav{gap:10px}.site-header nav>a{font-size:11px}}
+
+@media (min-width:1151px){.site-header .nav-interest{display:inline-flex}}

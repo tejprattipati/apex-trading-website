@@ -1404,7 +1404,7 @@
       },
       {
         "title": "Sector Teams",
-        "description": "Members join one of eight investment desks to develop sector-specific expertise."
+        "description": "Members join one of seven investment desks to develop sector-specific expertise."
       },
       {
         "title": "Education",
@@ -1429,10 +1429,9 @@
     ],
     "sectors": [
       "Technology, Media, & Telecommunications",
-      "Power, Utilities, & Infrastructure",
       "Healthcare",
       "Global Equities",
-      "Industrials",
+      "Industrials/Energy",
       "Fixed Income / Special Situations",
       "Financial Institutions Group",
       "Real Estate, Gaming & Lodging"
@@ -1447,17 +1446,6 @@
         },
         "alt": "Processor chip surrounded by glowing blue circuits",
         "source": "Image supplied by the site owner"
-      },
-      {
-        "name": "Power, Utilities & Infrastructure",
-        "image": {
-          "file": "assets/images/sector-power-utilities-infrastructure.jpg",
-          "optimized_width": 1200,
-          "optimized_height": 900
-        },
-        "alt": "Cooling towers releasing water vapor at Jaslovské Bohunice Nuclear Power Plant in Slovakia",
-        "source_url": "https://unsplash.com/photos/nuclear-power-plant-with-cooling-towers-emitting-steam-NjacvIB_vIQ",
-        "photographer": "Energie-portal.sk"
       },
       {
         "name": "Global Equities",
@@ -1493,7 +1481,7 @@
         "photographer": "Dmytro Vynohradov"
       },
       {
-        "name": "Industrials",
+        "name": "Industrials/Energy",
         "image": {
           "file": "assets/images/sector-industrials.jpg",
           "optimized_width": 1200,
