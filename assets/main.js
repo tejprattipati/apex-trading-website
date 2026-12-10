@@ -30,3 +30,14 @@ document.querySelector('[data-lightbox-next]')?.addEventListener('click',()=>sho
 
 // Reveal only below-the-fold content; everything remains visible without JavaScript.
 if('IntersectionObserver' in window&&!reducedMotion.matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(item=>{if(item.getBoundingClientRect().top>window.innerHeight){item.classList.add('will-reveal');observer.observe(item)}})}
+
+// Navigate between the site's main pages with the left and right arrow keys.
+document.addEventListener('keydown',event=>{
+  if(event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || !['ArrowLeft','ArrowRight'].includes(event.key)) return;
+  if(event.target instanceof Element && event.target.closest('input,textarea,select,button,summary,[contenteditable="true"],.gallery-track,dialog')) return;
+  const pages=[...document.querySelectorAll('#main-nav a')].filter(link=>link.hasAttribute('aria-current') || ['Home','Membership Experience','Investment Fund','Leadership','Alumni & Placements'].includes(link.textContent.trim()));
+  const current=pages.findIndex(link=>link.hasAttribute('aria-current'));
+  if(current<0 || pages.length!==5) return;
+  const next=(current+(event.key==='ArrowRight'?1:-1)+pages.length)%pages.length;
+  event.preventDefault();location.assign(pages[next].href);
+});
