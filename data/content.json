@@ -1403,12 +1403,12 @@
         "description": "Teams present equity research and stock pitches to the entire club and Investment Committee for prospective addition to the $25,000 portfolio"
       },
       {
-        "title": "Sector Teams",
-        "description": "Members join one of six investment desks to develop sector-specific expertise."
-      },
-      {
         "title": "Education",
         "description": "Our comprehensive education program takes a distinctive approach: members work through all six Breaking Into Wall Street (BIWS) guides before the end of freshman year. Summer education reinforces and builds on that foundation, so members enter sophomore year fully prepared for technical interviews and recruiting. Members also receive résumé and cover letter guidance, mock interviews, and networking support"
+      },
+      {
+        "title": "Sector Teams",
+        "description": "Members join one of six investment desks to develop sector-specific expertise."
       },
       {
         "title": "NYC Trek",
