@@ -56,7 +56,7 @@ def recruitment(show_interest=True):
         if item.get('alternative_sublabel'): detail += ' · '+item['alternative_sublabel']
         date_markup=f'<time datetime="{date}">{e(item.get("display_date",date))}</time>' if date else '<span class="event-tbd">TBD</span>'
         events+=f'<li class="event">{date_markup}<div><h3>{e(item["title"])}</h3>{f"<p>{e(detail)}</p>" if detail else ""}</div><span class="event-line" aria-hidden="true">—</span></li>'
-    return f'''<section class="section recruitment" id="recruitment"><div class="wrap recruitment-layout"><div class="recruitment-intro"><p class="eyebrow">Winter 2027 / Recruitment</p><h2>Winter 2027<br><em>Recruitment Timeline.</em></h2><p>Meet the members, explore the experience, and take the next step with ATG.</p>{ext(INTEREST,'Winter 2027 Interest Form <span>↗</span>','button dark') if show_interest else ''}<p class="schedule-note">Winter 2027 schedule · Dates TBD<br>Follow our interest list for future updates.</p></div><ol class="event-list">{events}</ol></div></section>'''
+    return f'''<section class="section recruitment" id="recruitment"><div class="wrap recruitment-layout"><div class="recruitment-intro"><p class="eyebrow">Winter 2027 / Recruitment</p><h2>Winter 2027<br><em>Recruitment Timeline.</em></h2>{ext(INTEREST,'Winter 2027 Interest Form <span>↗</span>','button dark') if show_interest else ''}</div><ol class="event-list">{events}</ol></div></section>'''
 
 def gallery():
     photos=''
