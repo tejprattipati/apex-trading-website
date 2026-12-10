@@ -157,3 +157,10 @@
 @media(max-width:600px){.fund-desks p{font-size:12.8px}.desk-symbols{gap:6.4px}.desk-symbols span{font-size:clamp(8px,2.4vw,12px);height:38.4px}.fund-examples>p{font-size:16.8px}.fund-examples .button{font-size:12.8px}}
 
 .fund-examples>p{font-weight:400}.fund-examples>p b{font-weight:600}
+
+.experience-title{column-span:all;margin:0 0 28px;font-size:clamp(2.8rem,4.5vw,4.8rem)}
+.subhero:has(+ .experience-layout){padding-bottom:calc(var(--space-section) * .6)}
+.subhero + .experience-layout{padding-top:calc(var(--space-section) * .6)}
+.subhero:has(+ #executive-board),body:has(.recent-section) main>.subhero{padding-bottom:calc(var(--space-section) * .6)}
+.subhero + #executive-board,body:has(.recent-section) main>.subhero + .section.wrap{padding-top:calc(var(--space-section) * .6)}
+.hero-bottom>span{font-family:var(--serif);font-weight:600;letter-spacing:.01em;line-height:1.2}
