@@ -1167,12 +1167,12 @@
         "UBS IBD (x2)",
         "Barclays IBD",
         "Jefferies IBD",
-        "Lincoln International",
+        "Lincoln International IBD",
         "Greenhill (x2)",
-        "Wells Fargo CIB",
+        "Wells Fargo IBD",
         "PeakSpan GE",
-        "Citi S&T (x2)",
-        "Fidelity Equity Research"
+        "Citi (x2)",
+        "Fidelity"
       ],
       "2027": [
         "JP Morgan IBD",
@@ -1183,9 +1183,7 @@
         "Houlihan Lokey IBD (x2)",
         "Wells Fargo IBD",
         "Baird IBD",
-        "Stifel IBD",
-        "Nomura IBD",
-        "Deloitte IBD"
+        "Stifel IBD"
       ],
       "2028": [
         "Goldman Sachs RE",
@@ -1196,8 +1194,8 @@
         "Citi IBD",
         "UBS IBD",
         "Barclays IBD",
-        "Houlihan Lokey",
-        "FT Partners",
+        "Houlihan Lokey IBD",
+        "FT Partners IBD",
         "Jefferies IBD (x3)",
         "Raymond James IBD",
         "RBC IBD (x2)",
@@ -1410,8 +1408,8 @@
         "description": "Teams present equity research and stock pitches to the entire club and Investment Committee for prospective addition to the $25,000 portfolio"
       },
       {
-        "title": "Education",
-        "description": "Our comprehensive education program takes a distinctive approach: members work through all six Breaking Into Wall Street (BIWS) guides before the end of freshman year. Summer education reinforces and builds on that foundation, so members enter sophomore year fully prepared for technical interviews and recruiting. Members also receive résumé and cover letter guidance, mock interviews, and networking support"
+        "title": "Exclusive Events",
+        "description": "Connect with industry leaders and firms through special ATG events, including this year’s Greenhill and Citi events. These conversations give members the opportunity to hear firsthand perspectives on finance, careers, and the industry"
       },
       {
         "title": "Sector Teams",
@@ -1422,8 +1420,8 @@
         "description": "Travel to New York to visit leading investment banks and gain a closer look at the industry. Meet professionals, learn about different teams and career paths, and ask questions about their work and recruiting experiences. The trek also gives members time to connect with one another beyond campus"
       },
       {
-        "title": "Exclusive Events",
-        "description": "Connect with industry leaders and firms through special ATG events, including this year’s David Hunt and Citi events. These conversations give members the opportunity to hear firsthand perspectives on finance, careers, and the industry"
+        "title": "Education",
+        "description": "Our comprehensive education program takes a distinctive approach: members work through all six Breaking Into Wall Street (BIWS) guides before the end of freshman year. Summer education reinforces and builds on that foundation, so members enter sophomore year fully prepared for technical interviews and recruiting. Members also receive résumé and cover letter guidance, mock interviews, and networking support"
       }
     ],
     "sectors": [
