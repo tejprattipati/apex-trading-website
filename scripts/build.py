@@ -39,14 +39,14 @@ def footer(page):
 def stats():
     return '''<section id="at-a-glance" class="stats wrap" aria-label="ATG at a glance"><div><strong>60<span>+</span></strong><p>Active members</p></div><div><strong>150<span>+</span></strong><p>Alumni</p></div><div><strong>$25,000</strong><p>Assets under management</p></div><div><strong>100<span>%</span></strong><p>Full-time placement</p></div></section>'''
 
-def pillars(full=False):
+def pillars(full=False, links=True):
     descriptions=["Put your ideas to work. Research businesses, develop investment theses, and help manage ATG’s $25,000 student-run portfolio.","Learn from members who have been in your shoes, with structured support for recruiting, technical preparation, and career decisions.","Connect with a community that shares an interest in finance—and brings a wide range of backgrounds, hobbies, and experiences to Michigan."]
     cards=''
     for i,p in enumerate(D['pillars']):
         desc=p['source_description'].replace('$10k','$25,000').rstrip('.')+'.' if full else descriptions[i]
         photo=p['photo'] if full else p.get('home_photo',p['photo'])
         position=f'style="object-position:{e(photo["display_position"])}"' if photo.get('display_position') else ''
-        cards+=f'''<article class="pillar reveal" id="pillar-{i+1}"><div class="pillar-photo">{image(photo,['ATG members together at a club event','ATG members presenting at the Michigan Ross podium','ATG members socializing'][i],extra=position)}<span>0{i+1}</span></div><div class="pillar-copy"><p class="eyebrow">{['Invest','Develop','Belong'][i]}</p><h3>{e(p['title'])}</h3><p>{e(desc)}</p>{f'<a class="text-link" href="about.html#pillar-{i+1}">Discover more <span>↗</span></a>' if not full else ''}</div></article>'''
+        cards+=f'''<article class="pillar reveal" id="pillar-{i+1}"><div class="pillar-photo">{image(photo,['ATG members together at a club event','ATG members presenting at the Michigan Ross podium','ATG members socializing'][i],extra=position)}<span>0{i+1}</span></div><div class="pillar-copy"><p class="eyebrow">{['Invest','Develop','Belong'][i]}</p><h3>{e(p['title'])}</h3><p>{e(desc)}</p>{f'<a class="text-link" href="about.html#pillar-{i+1}">Discover more <span>↗</span></a>' if not full and links else ''}</div></article>'''
     return f'<div class="pillars">{cards}</div>'
 
 def recruitment(show_interest=True):
@@ -160,10 +160,17 @@ def prospective(show_fund_examples=False):
                      '<li><strong>Recruiting support:</strong> Résumé and cover letter guidance, mock interviews, and networking support.</li></ul>')
         experiences+=f'<details class="experience-row"'+(' open' if i==0 else '')+f'><summary><span>0{i+1}</span><h3>{e(item["title"])}</h3><span class="disclosure" aria-hidden="true">+</span></summary>{content}</details>'
     example_links="""<div class=\"fund-examples\"><p><b>Vista Energy [NYSE: VIST]</b><br>Sample Pitch</p><a class=\"button outline\" href=\"assets/resources/vista-energy-sample-pitch.pdf\" download>Download PDF <span>↗</span></a><a class=\"button outline\" href=\"assets/resources/vista-energy-sample-model.xlsx\" download>Download Model <span>↗</span></a></div>""" if show_fund_examples else ''
-    return subhero('Prospective members','Your curiosity.<br><em>Our collective edge.</em>','The ATG experience connects practical investing, personal mentorship, and a community ready to grow with you.')+f'''
+    page = subhero('Prospective members','Your curiosity.<br><em>Our collective edge.</em>','The ATG experience connects practical investing, personal mentorship, and a community ready to grow with you.')+f'''
     <section class="section wrap experience-layout"><div class="experience-list"><h2 class="experience-title">New member <em>experience.</em></h2>{experiences}</div></section>
     <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="desk-section-content"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Six investment<br><em>desks.</em></h2><p>Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 fund.</p></div><div class="sector-card-grid">{sectors}</div></div><div class="fund-summary"><div class="fund-visual"><p class="eyebrow light">Assets under management</p><strong>$25,000</strong><div class="fund-desks"><p>Six investment desks</p><div class="desk-symbols" aria-label="Six investment desks"><span tabindex="0">TMT</span><span tabindex="0">FIXED INCOME</span><span tabindex="0">HC</span><span tabindex="0">INDUSTRIALS</span><span tabindex="0">REGAL</span><span tabindex="0">GE</span></div></div></div>{example_links}</div></div></section>
     {recruitment(show_interest=False)}'''
+    if not show_fund_examples:
+        start=page.index('<section class="section sector-grid-section"')
+        finish=page.index('<section class="section recruitment"', start)
+        mentorship=about()[about().index('<section id="mentorship"'):]
+        restored=f'''<section class="section pillars-section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">The ATG experience</p><h2>More than <em>investing.</em></h2></div></div>{pillars(links=False)}</div></section>{gallery()}{mentorship}'''
+        page=page[:start]+restored+page[finish:]
+    return page
 
 
 def leadership():

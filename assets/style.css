@@ -174,3 +174,6 @@
 .experience-sectors .sector-card h3:after{margin-top:8px}
 .experience-sectors .sector-card-image>span{font-size:17px;padding:3px 8px}
 @media(max-width:600px){.experience-sectors{margin:0 20px 20px;grid-template-columns:repeat(2,minmax(0,1fr))}.education-points{margin:0 20px 20px}}
+#at-a-glance + .section{padding-top:calc(var(--space-section) * .45)}
+#at-a-glance + .section .section-heading{margin-bottom:calc(var(--space-heading) * .7)}
+#at-a-glance + .section .section-heading h2{font-size:clamp(2.3rem,3.7vw,3.8rem)}
