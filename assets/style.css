@@ -113,3 +113,8 @@
 .hero-bottom>span{font-size:1.8em}
 
 .desk-symbols span{min-width:0;text-align:center;line-height:1.05;overflow-wrap:anywhere;padding:2px;font-size:clamp(8px,.7vw,11px)}
+@media(min-width:1101px){
+  .sector-grid-intro{grid-column:1;grid-row:1}
+  .sector-card-grid{grid-column:1;grid-row:2}
+  .fund-summary{grid-column:2;grid-row:1 / span 2;align-self:start;align-items:flex-start}
+}
