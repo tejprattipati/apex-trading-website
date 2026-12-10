@@ -23,10 +23,10 @@ def ext(url, label, cls=''):
     return f'<a class="{cls}" href="{url}" target="_blank" rel="noopener">{label}</a>'
 
 def header(page):
-    links=''.join(f'<a href="{path}"'+(' aria-current="page"' if path==page else '')+f'>{name}</a>' for path,name in PAGES)
+    links=''.join(f'<a href="{"./" if path == "index.html" else path}"'+(' aria-current="page"' if path==page else '')+f'>{name}</a>' for path,name in PAGES)
     forms=ext(INTEREST,'W27 Interest Form ↗','button small nav-interest')+ext(APPLICATION,'Application ↗','button small')
     return f'''<a class="skip-link" href="#main">Skip to content</a><header class="site-header">
-    <a class="brand" href="index.html" aria-label="Apex Trading Group home"><span class="brand-mark"><img src="{LOGO}" alt="ATG" width="{D['branding']['preferred_white_wordmark']['optimized_width']}" height="{D['branding']['preferred_white_wordmark']['optimized_height']}"></span><span class="brand-name">APEX<br>TRADING GROUP</span></a>
+    <a class="brand" href="./" aria-label="Apex Trading Group home"><span class="brand-mark"><img src="{LOGO}" alt="ATG" width="{D['branding']['preferred_white_wordmark']['optimized_width']}" height="{D['branding']['preferred_white_wordmark']['optimized_height']}"></span><span class="brand-name">APEX<br>TRADING GROUP</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span>Menu</span><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><path d="M1 1H15M1 6H15M1 11H15" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></button><nav id="main-nav" aria-label="Main navigation">{links}{forms}</nav></header>'''
 
 def footer(page):
@@ -34,7 +34,7 @@ def footer(page):
     if page=='prospective-members.html':
         actions=f'''<div class="prospective-actions">{ext(APPLICATION,'<span>View the application</span><span aria-hidden="true">↗</span>','button')}{ext(INTEREST,'<span>W27 Interest Form</span><span aria-hidden="true">↗</span>','button')}</div>'''
     return f'''<section class="join-band"><div class="wrap join-inner"><div><p class="eyebrow light">Your next chapter</p><h2>Build your future.<br><em>Find your people.</em></h2></div><div><p>Curious about investing? Get to know ATG.</p>{actions}</div></div></section>
-    <footer class="site-footer"><div class="wrap footer-main"><a class="footer-brand" href="index.html"><img src="{LOGO}" alt="Apex Trading Group" width="150" height="80"></a><div><p class="eyebrow light">Explore</p>{''.join(f'<a href="{path}">{name}</a>' for path,name in PAGES)}</div><div><p class="eyebrow light">Get in touch</p>{ext(INSTAGRAM,'Instagram ↗')}{ext(INTEREST,'W27 Interest Form ↗')}{ext(APPLICATION,'Application ↗')}</div></div><div class="wrap footer-bottom"><span>© 2026 Apex Trading Group</span><span>Est. 2014 — Ann Arbor, MI</span><a href="#top">Back to top ↑</a></div></footer>'''
+    <footer class="site-footer"><div class="wrap footer-main"><a class="footer-brand" href="./"><img src="{LOGO}" alt="Apex Trading Group" width="150" height="80"></a><div><p class="eyebrow light">Explore</p>{''.join(f'<a href="{"./" if path == "index.html" else path}">{name}</a>' for path,name in PAGES)}</div><div><p class="eyebrow light">Get in touch</p>{ext(INSTAGRAM,'Instagram ↗')}{ext(INTEREST,'W27 Interest Form ↗')}{ext(APPLICATION,'Application ↗')}</div></div><div class="wrap footer-bottom"><span>© 2026 Apex Trading Group</span><span>Est. 2014 — Ann Arbor, MI</span><a href="#top">Back to top ↑</a></div></footer>'''
 
 def stats():
     return '''<section id="at-a-glance" class="stats wrap" aria-label="ATG at a glance"><div><strong>60<span>+</span></strong><p>Active members</p></div><div><strong>150<span>+</span></strong><p>Alumni</p></div><div><strong>$25,000</strong><p>Assets under management</p></div><div><strong>100<span>%</span></strong><p>Full-time placement</p></div></section>'''
@@ -210,7 +210,7 @@ for alias,target in [('team-1','about.html'),('about','about.html'),('placement'
     (folder/'index.html').write_text(text)
 (ROOT/'team-1.html').write_text((ROOT/'about.html').read_text())
 (ROOT/'.nojekyll').touch()
-notfound=document('404.html','Page not found','<section class="subhero"><div class="wrap"><p class="eyebrow light">404 / Page not found</p><h1>Let’s get you<br><em>back on track.</em></h1><div class="actions"><a class="button" href="index.html">Return home →</a></div></div></section>')
-notfound=notfound.replace('<head>','<head><base href="https://tejprattipati.github.io/apex-trading-website/">',1).replace('href="#','href="index.html#')
+notfound=document('404.html','Page not found','<section class="subhero"><div class="wrap"><p class="eyebrow light">404 / Page not found</p><h1>Let’s get you<br><em>back on track.</em></h1><div class="actions"><a class="button" href="./">Return home →</a></div></div></section>')
+notfound=notfound.replace('<head>','<head><base href="https://tejprattipati.github.io/apex-trading-website/">',1).replace('href="#','href="./#')
 (ROOT/'404.html').write_text(notfound)
 print('Built pages, legacy URL aliases, and 404 page.')
