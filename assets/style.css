@@ -197,3 +197,13 @@
 .person-links a svg{display:block;width:24px;height:24px}
 .person-links a:hover{color:#42627f}
 #executive-board .person-info>p{font-size:clamp(11px,1.4vw,18px);line-height:1.4;letter-spacing:.04em}
+.interest-section{display:grid;grid-template-columns:minmax(220px,.75fr) minmax(0,1.25fr);gap:80px;align-items:start}
+.interest-intro>p:not(.eyebrow){max-width:400px;margin-top:24px;line-height:1.8}
+.interest-form{background:#fff;border:1px solid var(--line);padding:clamp(24px,4vw,48px);box-shadow:0 12px 34px rgba(11,29,51,.05)}
+.interest-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.interest-fields label{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.interest-fields input,.interest-fields select{width:100%;min-height:52px;border:1px solid #aebdca;background:#fff;padding:12px 14px;color:var(--navy);font:400 16px var(--sans)}
+.interest-fields small{font-size:12px;text-transform:none;font-weight:400;letter-spacing:normal}
+.interest-full{grid-column:1/-1}.interest-form button{margin-top:30px}.interest-form button:disabled{opacity:.6;cursor:wait}
+.interest-status{min-height:1.7em;margin-top:18px;color:var(--navy)}.interest-honeypot{position:absolute;left:-9999px}.interest-response{display:none}
+@media(max-width:760px){.interest-section{grid-template-columns:1fr;gap:32px}.interest-fields{grid-template-columns:1fr}.interest-full{grid-column:auto}}
