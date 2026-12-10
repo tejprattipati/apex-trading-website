@@ -52,10 +52,11 @@ def pillars(full=False):
 def recruitment(show_interest=True):
     events=''
     for item in D['recruitment']['events']:
-        date=item['date']; detail=item.get('location',item.get('time',''))
+        date=item.get('date'); detail=item.get('location',item.get('time',''))
         if item.get('alternative_sublabel'): detail += ' · '+item['alternative_sublabel']
-        events+=f'<li class="event"><time datetime="{date}"><span>SEP</span>{int(date[-2:]):02d}</time><div><h3>{e(item["title"])}</h3><p>{e(detail)}</p></div><span class="event-line" aria-hidden="true">—</span></li>'
-    return f'''<section class="section recruitment" id="recruitment"><div class="wrap recruitment-layout"><div class="recruitment-intro"><p class="eyebrow">Fall 2026 / Recruitment</p><h2>It starts with<br><em>a conversation.</em></h2><p>Meet the members, explore the experience, and take the next step with ATG.</p>{ext(INTEREST,'Join the interest list <span>↗</span>','button dark') if show_interest else ''}<p class="schedule-note">Fall 2026 schedule · September 9–21<br>Follow our interest list for future updates.</p></div><ol class="event-list">{events}</ol></div></section>'''
+        date_markup=f'<time datetime="{date}">{e(item.get("display_date",date))}</time>' if date else '<span class="event-tbd">TBD</span>'
+        events+=f'<li class="event">{date_markup}<div><h3>{e(item["title"])}</h3>{f"<p>{e(detail)}</p>" if detail else ""}</div><span class="event-line" aria-hidden="true">—</span></li>'
+    return f'''<section class="section recruitment" id="recruitment"><div class="wrap recruitment-layout"><div class="recruitment-intro"><p class="eyebrow">Winter 2027 / Recruitment</p><h2>It starts with<br><em>a conversation.</em></h2><p>Meet the members, explore the experience, and take the next step with ATG.</p>{ext(INTEREST,'Join the interest list <span>↗</span>','button dark') if show_interest else ''}<p class="schedule-note">Winter 2027 schedule · Dates TBD<br>Follow our interest list for future updates.</p></div><ol class="event-list">{events}</ol></div></section>'''
 
 def gallery():
     photos=''
@@ -185,7 +186,7 @@ DESCRIPTIONS={
  'investment-fund.html':'Explore ATG investment sectors and pitch highlights.',
  'about.html':'Meet the executive board of Apex Trading Group at the University of Michigan.',
  'placement.html':'Explore Apex Trading Group’s alumni network, firm placements, and recent placement for the classes of 2026, 2027, and 2028.',
- 'prospective-members.html':'Discover the ATG new member experience, eight investment sectors, and Fall 2026 recruitment schedule.'}
+ 'prospective-members.html':'Discover the ATG new member experience, eight investment sectors, and Winter 2027 recruitment schedule.'}
 
 def document(page,title,content):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1d33"><title>{title} — Apex Trading Group | University of Michigan</title><meta name="description" content="{e(DESCRIPTIONS.get(page,DESCRIPTIONS['index.html']))}"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v={FAVICON_VERSION}"><link rel="stylesheet" href="assets/fonts/fonts.css?v={FONTS_VERSION}"><link rel="stylesheet" href="assets/style.css?v={STYLE_VERSION}"></head><body id="top">{header(page)}<main id="main">{content}</main>{footer(page)}<script src="assets/main.js?v={SCRIPT_VERSION}" defer></script></body></html>'''

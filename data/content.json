@@ -1592,44 +1592,27 @@
     ]
   },
   "recruitment": {
-    "title": "Fall 2026 Recruitment",
+    "title": "Winter 2027 Recruitment",
     "events": [
       {
-        "date": "2026-09-09",
-        "display_date": "Sept. 9th",
-        "title": "Meet the Clubs",
-        "location": "Ross Winter Garden"
+        "display_date": "TBD",
+        "title": "BBA Meet the Clubs"
       },
       {
-        "date": "2026-09-16",
-        "display_date": "Sept. 16th",
-        "title": "Mass Meeting",
-        "location": "R2210"
+        "display_date": "TBD",
+        "title": "Mass Meeting"
       },
       {
-        "date": "2026-09-18",
-        "display_date": "Sept. 18th",
-        "title": "Meet the Members",
-        "location": "Vic Village South Rooftop"
+        "display_date": "TBD",
+        "title": "Application/Pitch Workshop"
       },
       {
-        "date": "2026-09-20",
-        "display_date": "Sept. 20th",
-        "title": "Coffee Chats",
-        "location": "Multiple Locations",
-        "alternative_sublabel": "Signups Released"
+        "display_date": "TBD",
+        "title": "Senior/Career Panel"
       },
       {
-        "date": "2026-09-21",
-        "display_date": "Sept. 21st",
-        "title": "Application & Resume Workshop",
-        "location": "R2310"
-      },
-      {
-        "date": "2026-09-21",
-        "display_date": "Sept. 21st",
-        "title": "Application Due",
-        "time": "11:59pm"
+        "display_date": "TBD",
+        "title": "Applications Due"
       }
     ]
   },
