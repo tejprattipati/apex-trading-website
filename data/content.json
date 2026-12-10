@@ -1234,8 +1234,8 @@
         "company": "Brookfield Asset Management",
         "asset": {
           "file": "assets/images/brookfield.svg",
-          "optimized_width": 655.0,
-          "optimized_height": 100.0,
+          "optimized_width": 655,
+          "optimized_height": 100,
           "source_url": "https://www.brookfield.com/",
           "monochrome": true
         }
@@ -1244,8 +1244,8 @@
         "company": "Cerberus Capital Management",
         "asset": {
           "file": "assets/images/cerberus.svg",
-          "optimized_width": 135.0,
-          "optimized_height": 25.0,
+          "optimized_width": 135,
+          "optimized_height": 25,
           "source_url": "https://www.cerberus.com/wp-content/themes/cerberus/assets/images/logo.svg"
         }
       },
@@ -1253,8 +1253,8 @@
         "company": "BDT & MSD Partners",
         "asset": {
           "file": "assets/images/bdt-msd.svg",
-          "optimized_width": 154.0,
-          "optimized_height": 32.0,
+          "optimized_width": 154,
+          "optimized_height": 32,
           "source_url": "https://cdn.prod.website-files.com/690a39bcd7ab2972d1f443e7/6916dd3f3c2a75b9104c6b14_4ed8ccb275296da565bbd24153d8a628_bdt%26msd-logo.svg"
         }
       },
@@ -1503,6 +1503,21 @@
     "pitch_returns_note": "Returns as of November 30, 2026",
     "pitch_highlights": [
       {
+        "company": "Palantir Technologies",
+        "ticker": "PLTR",
+        "pitch_term": "February 2024",
+        "pitch_provenance": "Pitch month and continuing portfolio holding provided by ATG.",
+        "baseline_price": 16.03,
+        "baseline_date": "2024-02-01",
+        "baseline_type": "February 2024 intraday low",
+        "baseline_source": "https://www.statmuse.com/money/ask/pltr-stock-price-by-month-2024",
+        "closing_price": 188.41,
+        "closing_date": "2026-12-09",
+        "price_source": "https://finance.yahoo.com/quote/PLTR/history/",
+        "return_precision": 2,
+        "return_label": "Since February 2024 low"
+      },
+      {
         "company": "Glaukos Corporation",
         "ticker": "GKOS",
         "pitch_term": "March 2026",
@@ -1510,8 +1525,8 @@
         "baseline_date": "2026-03-13",
         "baseline_type": "March 2026 intraday low",
         "baseline_source": "https://www.quiverquant.com/stock/GKOS/historical-prices/",
-        "closing_price": 262.21,
-        "closing_date": "2026-11-30",
+        "closing_price": 250.89,
+        "closing_date": "2026-12-09",
         "price_source": "https://finance.yahoo.com/quote/GKOS/history/",
         "return_precision": 2,
         "return_label": "Return since pitch",
@@ -1527,9 +1542,9 @@
         "baseline_type": "March 2026 intraday low",
         "baseline_source": "https://www.quiverquant.com/stock/GO/historical-prices/",
         "return_label": "Return since pitch",
-        "closing_price": 11.53,
-        "closing_date": "2026-11-30",
-        "price_source": "https://stockscan.io/stocks/GO/price-history"
+        "closing_price": 11.42,
+        "closing_date": "2026-12-09",
+        "price_source": "https://wallstreetnumbers.com/stocks/go/price"
       },
       {
         "company": "Zebra Technologies",
@@ -1542,9 +1557,9 @@
         "baseline_type": "March 2026 intraday low",
         "baseline_source": "https://ca.finance.yahoo.com/quote/ZBRA/history/",
         "return_label": "Return since pitch",
-        "closing_price": 329.66,
-        "closing_date": "2026-11-30",
-        "price_source": "https://finance.yahoo.com/quote/ZBRA/"
+        "closing_price": 323.46,
+        "closing_date": "2026-12-09",
+        "price_source": "https://chartexchange.com/symbol/nasdaq-zbra/historical/"
       }
     ],
     "pitch_returns_basis": "Calculated from the lowest price during the pitch month; not actual fund returns.",
