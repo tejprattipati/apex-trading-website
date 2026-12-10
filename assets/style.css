@@ -177,3 +177,5 @@
 #at-a-glance + .section{padding-top:calc(var(--space-section) * .45)}
 #at-a-glance + .section .section-heading{margin-bottom:calc(var(--space-heading) * .7)}
 #at-a-glance + .section .section-heading h2{font-size:clamp(2.3rem,3.7vw,3.8rem)}
+
+#at-a-glance + .section .section-heading{margin-top:32px;margin-bottom:0}
