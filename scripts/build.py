@@ -30,7 +30,7 @@ def header(page):
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span>Menu</span><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><path d="M1 1H15M1 6H15M1 11H15" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></button><nav id="main-nav" aria-label="Main navigation">{links}{forms}</nav></header>'''
 
 def footer(page):
-    actions=ext(INTEREST,'Stay in the loop <span>↗</span>','button')
+    actions=ext(INTEREST,'W27 Interest Form <span>↗</span>','button')
     if page=='prospective-members.html':
         actions=f'''<div class="prospective-actions">{ext(APPLICATION,'<span>View the application</span><span aria-hidden="true">↗</span>','button')}{ext(INTEREST,'<span>W27 Interest Form</span><span aria-hidden="true">↗</span>','button')}</div>'''
     return f'''<section class="join-band"><div class="wrap join-inner"><div><p class="eyebrow light">Your next chapter</p><h2>Build your future.<br><em>Find your people.</em></h2></div><div><p>Curious about investing? Get to know ATG.</p>{actions}</div></div></section>
