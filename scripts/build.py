@@ -144,7 +144,7 @@ def pitch_highlights():
     return f'''<div class="pitch-highlights"><p class="eyebrow">Selected pitch highlights</p>{rows}</div>'''
 
 def prospective(show_fund_examples=False):
-    sectors=''.join(f'<article class="sector-card"><div class="sector-card-image">{image(s["image"],s["alt"])}<span>0{i+1}</span></div><h3>{e(s["name"])}</h3></article>' for i,s in enumerate(D['prospective_members']['sector_cards']))
+    sectors=''.join(f'<article class="sector-card"><div class="sector-card-image">{image(s["image"],s["alt"])}<span>0{i+1}</span></div><h3>{e('Global' if s["name"] == 'Global Equities' else s["name"])}</h3></article>' for i,s in enumerate(D['prospective_members']['sector_cards']))
     experiences=''
     for i,item in enumerate(D['prospective_members']['experiences']):
         text=item['description'].replace('cold- emailing','cold emailing').replace('bank- specific','bank-specific')
@@ -162,7 +162,7 @@ def prospective(show_fund_examples=False):
     example_links="""<div class=\"fund-examples\"><p><b>Vista Energy [NYSE: VIST]</b><br>Sample Pitch</p><a class=\"button outline\" href=\"assets/resources/vista-energy-sample-pitch.pdf\" download>Download Pitch Deck <span>↗</span></a><a class=\"button outline\" href=\"assets/resources/vista-energy-sample-model.xlsx\" download>Download Model <span>↗</span></a></div>""" if show_fund_examples else ''
     page = subhero('Prospective members','Your curiosity.<br><em>Our collective edge.</em>','The ATG experience connects practical investing, personal mentorship, and a community ready to grow with you.')+f'''
     <section class="section wrap experience-layout"><div class="experience-list"><h2 class="experience-title">New member <em>experience.</em></h2>{experiences}</div></section>
-    <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="desk-section-content"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Six investment<br><em>desks.</em></h2><p>Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 fund.</p></div><div class="sector-card-grid">{sectors}</div></div><div class="fund-summary"><div class="fund-visual"><p class="eyebrow light">Assets under management</p><strong>$25,000</strong><div class="fund-desks"><p>Six investment desks</p><div class="desk-symbols" aria-label="Six investment desks"><span tabindex="0">TMT</span><span tabindex="0">FIXED INCOME</span><span tabindex="0">HC</span><span tabindex="0">INDUSTRIALS</span><span tabindex="0">REGAL</span><span tabindex="0">GE</span></div></div></div>{example_links}</div></div></section>
+    <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="desk-section-content"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Six investment<br><em>desks.</em></h2><p>Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 fund.</p></div><div class="sector-card-grid">{sectors}</div></div><div class="fund-summary"><div class="fund-visual"><p class="eyebrow light">Assets under management</p><strong>$25,000</strong><div class="fund-desks"><p>Six investment desks</p><div class="desk-symbols" aria-label="Six investment desks"><span tabindex="0">TMT</span><span tabindex="0">FIXED INCOME</span><span tabindex="0">HC</span><span tabindex="0">INDUSTRIALS</span><span tabindex="0">REGAL</span><span tabindex="0">GLOBAL</span></div></div></div>{example_links}</div></div></section>
     {recruitment(show_interest=False)}'''
     if not show_fund_examples:
         start=page.index('<section class="section sector-grid-section"')
@@ -175,14 +175,14 @@ def prospective(show_fund_examples=False):
 
 def leadership():
     existing=about()
-    hero=existing.split('<nav class="section-nav',1)[0]
+    hero=existing.split('<nav class="section-nav',1)[0].replace('The University of Michigan’s premier student investment organization. Built around real-world experience, professional growth, and the people who make it possible.', 'Meet the student leaders who guide ATG’s investment fund, education, professional development, and community.')
     board=existing[existing.index('<section id="executive-board"'):existing.index('<section id="pillars"')]
     return hero+board
 
 def investment_fund():
     existing=prospective(show_fund_examples=True)
     sectors=existing[existing.index('<section class="section sector-grid-section"'):existing.index('<section class="section recruitment"')]
-    return subhero('Investment fund','Our investment<br><em>sectors.</em>','Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 fund.')+sectors+f'<section class="section wrap">{pitch_highlights()}</section>'
+    return subhero('Investment fund','The ATG<br><em>fund.</em>','Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 fund.')+sectors+f'<section class="section wrap">{pitch_highlights()}</section>'
 
 def alumni_placement():
     existing=about()
