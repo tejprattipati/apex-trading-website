@@ -118,3 +118,7 @@
   .sector-card-grid{grid-column:1;grid-row:2}
   .fund-summary{grid-column:2;grid-row:1 / span 2;align-self:start;align-items:flex-start}
 }
+.fund-summary{flex-direction:column;align-items:center;gap:26px}
+.fund-visual{flex:0 1 auto;width:100%}
+.fund-examples{flex:0 1 auto;width:100%;max-width:260px;text-align:center;border-left:0;border-top:1px solid #788fa5;padding:20px 0 0}
+@media(min-width:1101px){.fund-summary{align-items:center}}
