@@ -24,7 +24,7 @@ def ext(url, label, cls=''):
 
 def header(page):
     links=''.join(f'<a href="{path}"'+(' aria-current="page"' if path==page else '')+f'>{name}</a>' for path,name in PAGES)
-    forms=ext(INTEREST,'Interest form ↗','nav-interest')+ext(APPLICATION,'Application ↗','button small')
+    forms=ext(INTEREST,'Winter 2027 Interest Form ↗','nav-interest')+ext(APPLICATION,'Application ↗','button small')
     return f'''<a class="skip-link" href="#main">Skip to content</a><header class="site-header">
     <a class="brand" href="index.html" aria-label="Apex Trading Group home"><span class="brand-mark"><img src="{LOGO}" alt="ATG" width="{D['branding']['preferred_white_wordmark']['optimized_width']}" height="{D['branding']['preferred_white_wordmark']['optimized_height']}"></span><span class="brand-name">APEX<br>TRADING GROUP</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span>Menu</span><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><path d="M1 1H15M1 6H15M1 11H15" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></button><nav id="main-nav" aria-label="Main navigation">{links}{forms}</nav></header>'''
@@ -32,9 +32,9 @@ def header(page):
 def footer(page):
     actions=ext(INTEREST,'Stay in the loop <span>↗</span>','button')
     if page=='prospective-members.html':
-        actions=f'''<div class="prospective-actions">{ext(APPLICATION,'<span>View the application</span><span aria-hidden="true">↗</span>','button')}{ext(INTEREST,'<span>Interest form</span><span aria-hidden="true">↗</span>','button')}</div>'''
+        actions=f'''<div class="prospective-actions">{ext(APPLICATION,'<span>View the application</span><span aria-hidden="true">↗</span>','button')}{ext(INTEREST,'<span>Winter 2027 Interest Form</span><span aria-hidden="true">↗</span>','button')}</div>'''
     return f'''<section class="join-band"><div class="wrap join-inner"><div><p class="eyebrow light">Your next chapter</p><h2>Build your future.<br><em>Find your people.</em></h2></div><div><p>Curious about investing? Get to know ATG.</p>{actions}</div></div></section>
-    <footer class="site-footer"><div class="wrap footer-main"><a class="footer-brand" href="index.html"><img src="{LOGO}" alt="Apex Trading Group" width="150" height="80"><span>Built by students, for students.<br>University of Michigan · Ann Arbor</span></a><div><p class="eyebrow light">Explore</p>{''.join(f'<a href="{path}">{name}</a>' for path,name in PAGES)}</div><div><p class="eyebrow light">Get in touch</p><a href="mailto:atgeboard26@umich.edu">atgeboard26@umich.edu</a>{ext(INSTAGRAM,'Instagram ↗')}{ext(INTEREST,'Interest form ↗')}{ext(APPLICATION,'Application ↗')}</div></div><div class="wrap footer-bottom"><span>© 2026 Apex Trading Group</span><span>Est. 2014 — Ann Arbor, MI</span><a href="#top">Back to top ↑</a></div></footer>'''
+    <footer class="site-footer"><div class="wrap footer-main"><a class="footer-brand" href="index.html"><img src="{LOGO}" alt="Apex Trading Group" width="150" height="80"><span>Built by students, for students.<br>University of Michigan · Ann Arbor</span></a><div><p class="eyebrow light">Explore</p>{''.join(f'<a href="{path}">{name}</a>' for path,name in PAGES)}</div><div><p class="eyebrow light">Get in touch</p><a href="mailto:atgeboard26@umich.edu">atgeboard26@umich.edu</a>{ext(INSTAGRAM,'Instagram ↗')}{ext(INTEREST,'Winter 2027 Interest Form ↗')}{ext(APPLICATION,'Application ↗')}</div></div><div class="wrap footer-bottom"><span>© 2026 Apex Trading Group</span><span>Est. 2014 — Ann Arbor, MI</span><a href="#top">Back to top ↑</a></div></footer>'''
 
 def stats():
     return '''<section id="at-a-glance" class="stats wrap" aria-label="ATG at a glance"><div><strong>60<span>+</span></strong><p>Active members</p></div><div><strong>150<span>+</span></strong><p>Alumni</p></div><div><strong>$25,000</strong><p>Assets under management</p></div><div><strong>100<span>%</span></strong><p>Full-time placement</p></div></section>'''
@@ -56,7 +56,7 @@ def recruitment(show_interest=True):
         if item.get('alternative_sublabel'): detail += ' · '+item['alternative_sublabel']
         date_markup=f'<time datetime="{date}">{e(item.get("display_date",date))}</time>' if date else '<span class="event-tbd">TBD</span>'
         events+=f'<li class="event">{date_markup}<div><h3>{e(item["title"])}</h3>{f"<p>{e(detail)}</p>" if detail else ""}</div><span class="event-line" aria-hidden="true">—</span></li>'
-    return f'''<section class="section recruitment" id="recruitment"><div class="wrap recruitment-layout"><div class="recruitment-intro"><p class="eyebrow">Winter 2027 / Recruitment</p><h2>It starts with<br><em>a conversation.</em></h2><p>Meet the members, explore the experience, and take the next step with ATG.</p>{ext(INTEREST,'Join the interest list <span>↗</span>','button dark') if show_interest else ''}<p class="schedule-note">Winter 2027 schedule · Dates TBD<br>Follow our interest list for future updates.</p></div><ol class="event-list">{events}</ol></div></section>'''
+    return f'''<section class="section recruitment" id="recruitment"><div class="wrap recruitment-layout"><div class="recruitment-intro"><p class="eyebrow">Winter 2027 / Recruitment</p><h2>Winter 2027<br><em>Recruitment Timeline.</em></h2><p>Meet the members, explore the experience, and take the next step with ATG.</p>{ext(INTEREST,'Winter 2027 Interest Form <span>↗</span>','button dark') if show_interest else ''}<p class="schedule-note">Winter 2027 schedule · Dates TBD<br>Follow our interest list for future updates.</p></div><ol class="event-list">{events}</ol></div></section>'''
 
 def gallery():
     photos=''
