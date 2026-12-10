@@ -85,107 +85,105 @@
   },
   "board": [
     {
-      "name": "Will VanWingerden",
-      "role": "Co-President",
-      "email": "willvw@umich.edu",
+      "name": "Tej Prattipati",
+      "role": "President",
       "photo": {
-        "name": "will-vanwingerden",
+        "name": "tej-prattipati-new",
         "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_2fd2273af8af4b6397282ffcf83b5e8c~mv2.jpg",
-        "source_alt": "IMG_5909.JPG",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 5,
-        "optimized_width": 841,
-        "optimized_height": 900,
-        "file": "assets/images/will-vanwingerden.webp"
+        "source": "User-provided replacement headshot",
+        "file": "assets/images/tej-prattipati-new.png",
+        "optimized_width": 1254,
+        "optimized_height": 1254
       }
     },
     {
-      "name": "Jack Xu",
-      "role": "Co-President",
-      "email": "jackxu@umich.edu",
+      "name": "Chris Louie",
+      "role": "VP Professional Development",
       "photo": {
-        "name": "jack-xu",
+        "name": "chris-louie",
         "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_bb72fa0217ed4f4c9388475e8667102a~mv2.png",
-        "source_alt": "IMG_0494.PNG",
-        "maxwidth": 900,
+        "source_url": "https://www.linkedin.com/in/crlouie/",
+        "source_alt": "Chris Louie headshot",
         "page": "about",
-        "source_image_index": 3,
-        "optimized_width": 639,
-        "optimized_height": 900,
-        "file": "assets/images/jack-xu.webp"
+        "optimized_width": 800,
+        "optimized_height": 800,
+        "file": "assets/images/chris-louie.jpg"
       }
     },
     {
-      "name": "Massimo Garcia",
-      "role": "VP of Education",
-      "email": "massimog@umich.edu",
+      "name": "Eddie Chen",
+      "role": "VP Investments / Portfolio Management",
       "photo": {
-        "name": "massimo-garcia",
+        "name": "edward-chen",
         "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_94893fac8811426e993707af640cbc3c~mv2.jpg",
-        "source_alt": "_MG_7717 (1).JPG",
+        "source_url": "https://static.wixstatic.com/media/044a0c_0d749c5978ce4a6789b28d57f35bbc35~mv2.png",
+        "source_alt": "eddiec.png",
         "maxwidth": 900,
         "page": "about",
-        "source_image_index": 7,
-        "optimized_width": 600,
-        "optimized_height": 900,
-        "file": "assets/images/massimo-garcia.webp"
+        "source_image_index": 22,
+        "optimized_width": 800,
+        "optimized_height": 800,
+        "file": "assets/images/edward-chen.webp"
       }
     },
     {
-      "name": "Oliver Kosinski",
-      "role": "VP of Recruitment",
-      "email": "oliverko@umich.edu",
+      "name": "Ava Goldsmith",
+      "role": "VP Internal Relations",
       "photo": {
-        "name": "oliver-kosinski",
+        "name": "ava-goldsmith",
         "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_8816e70512574f1d83eb7d9fa6d54d71~mv2.jpg",
-        "source_alt": "IMG_1132.JPG",
+        "source_url": "https://static.wixstatic.com/media/044a0c_da940d4652ca43848476f9df3b78b4cb~mv2.jpeg",
+        "source_alt": "avag.jpeg",
         "maxwidth": 900,
         "page": "about",
-        "source_image_index": 6,
-        "optimized_width": 599,
-        "optimized_height": 900,
-        "file": "assets/images/oliver-kosinski.webp",
-        "zoom": 1.15,
-        "position": "center 65%"
+        "source_image_index": 21,
+        "optimized_width": 800,
+        "optimized_height": 800,
+        "file": "assets/images/ava-goldsmith.webp"
       }
     },
     {
-      "name": "Julia Zou",
-      "role": "VP of Internal Relations",
-      "email": "juliazou@umich.edu",
+      "name": "Matthew Hunt",
+      "role": "VP External Relations",
       "photo": {
-        "name": "julia-zou",
+        "name": "matthew-hunt",
         "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_8a06da7583474043bd73d4853b02d894~mv2.jpg",
-        "source_alt": "IMG_4234 (1).JPG",
+        "source_url": "https://static.wixstatic.com/media/044a0c_e5d299b0ae0542d9b7aeecfc21c3f865~mv2.jpeg",
+        "source_alt": "matthunt.jpeg",
         "maxwidth": 900,
         "page": "about",
-        "source_image_index": 4,
-        "optimized_width": 600,
-        "optimized_height": 900,
-        "file": "assets/images/julia-zou.webp"
+        "source_image_index": 16,
+        "optimized_width": 800,
+        "optimized_height": 800,
+        "file": "assets/images/matthew-hunt.webp"
       }
     },
     {
-      "name": "Hadi Chamra",
-      "role": "VP of External Relations",
-      "email": "hchamra@umich.edu",
+      "name": "Amelia Kayi",
+      "role": "VP Operations",
       "photo": {
-        "name": "hadi-chamra",
+        "name": "amelia-kayi",
         "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_aea3abbdcdbd4288baf0f47139163853~mv2.jpg",
-        "source_alt": "IMG_8798.JPG",
+        "source_url": "https://static.wixstatic.com/media/044a0c_5215ec88f80545869d2c51115d909bb1~mv2.jpeg",
+        "source_alt": "amelia.jpeg",
         "maxwidth": 900,
         "page": "about",
-        "source_image_index": 10,
-        "optimized_width": 900,
-        "optimized_height": 572,
-        "file": "assets/images/hadi-chamra.webp"
+        "source_image_index": 15,
+        "optimized_width": 800,
+        "optimized_height": 800,
+        "file": "assets/images/amelia-kayi.webp"
+      }
+    },
+    {
+      "name": "Grant Fidel",
+      "role": "VP Recruitment",
+      "photo": {
+        "name": "grant-fidel",
+        "category": "headshot",
+        "source_url": "https://drive.google.com/file/d/1Vx3LLJXmBwX4bnFo0EbvT3CRPG4h9JiG/view",
+        "file": "assets/images/grant-fidel.jpg",
+        "optimized_width": 1101,
+        "optimized_height": 1639
       }
     }
   ],
@@ -236,128 +234,6 @@
         "optimized_width": 800,
         "optimized_height": 800,
         "file": "assets/images/shailey-patel.webp"
-      }
-    },
-    {
-      "name": "Amelia Kayi",
-      "role": "Member Experience Chair",
-      "photo": {
-        "name": "amelia-kayi",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_5215ec88f80545869d2c51115d909bb1~mv2.jpeg",
-        "source_alt": "amelia.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 15,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/amelia-kayi.webp"
-      }
-    },
-    {
-      "name": "Matthew Hunt",
-      "role": "Member Experience Chair",
-      "photo": {
-        "name": "matthew-hunt",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_e5d299b0ae0542d9b7aeecfc21c3f865~mv2.jpeg",
-        "source_alt": "matthunt.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 16,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/matthew-hunt.webp"
-      }
-    },
-    {
-      "name": "Tej Prattipati",
-      "role": "Global Equities Sector Head",
-      "photo": {
-        "name": "tej-prattipati-new",
-        "category": "headshot",
-        "source": "User-provided replacement headshot",
-        "file": "assets/images/tej-prattipati-new.png",
-        "optimized_width": 1254,
-        "optimized_height": 1254
-      }
-    },
-    {
-      "name": "John McWilliams",
-      "role": "Healthcare Sector Head",
-      "photo": {
-        "name": "john-mcwilliams",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_cd3eac070c2645eebc8802aeb03845bf~mv2.jpeg",
-        "source_alt": "johnmcw.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 19,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/john-mcwilliams.webp"
-      }
-    },
-    {
-      "name": "Marc Akella",
-      "role": "Industrials Sector Head",
-      "photo": {
-        "name": "marc-akella",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_542666c6cef64317b3f4e0deb617af1c~mv2.jpeg",
-        "source_alt": "marca.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 20,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/marc-akella.webp"
-      }
-    },
-    {
-      "name": "Ava Goldsmith",
-      "role": "PUI Sector Head",
-      "photo": {
-        "name": "ava-goldsmith",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_da940d4652ca43848476f9df3b78b4cb~mv2.jpeg",
-        "source_alt": "avag.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 21,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/ava-goldsmith.webp"
-      }
-    },
-    {
-      "name": "Eddie Chen",
-      "role": "TMT Sector Head",
-      "photo": {
-        "name": "edward-chen",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_0d749c5978ce4a6789b28d57f35bbc35~mv2.png",
-        "source_alt": "eddiec.png",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 22,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/edward-chen.webp"
-      }
-    },
-    {
-      "name": "Chris Louie",
-      "role": "TMT Sector Head",
-      "photo": {
-        "name": "chris-louie",
-        "category": "headshot",
-        "source_url": "https://www.linkedin.com/in/crlouie/",
-        "source_alt": "Chris Louie headshot",
-        "page": "about",
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/chris-louie.jpg"
       }
     },
     {
@@ -1594,7 +1470,7 @@
       },
       {
         "title": "Sector Teams",
-        "description": "Members are divided into 6 industry verticals to develop sector-specific expertise"
+        "description": "Members join one of eight investment desks to develop sector-specific expertise."
       },
       {
         "title": "Education",
@@ -1623,7 +1499,9 @@
       "Healthcare",
       "Global Equities",
       "Industrials",
-      "Fixed Income / Special Situations"
+      "Fixed Income / Special Situations",
+      "Financial Institutions Group",
+      "Real Estate, Gaming & Lodging"
     ],
     "sector_cards": [
       {
@@ -1690,6 +1568,28 @@
         "alt": "Industrial robot arms on a factory production line",
         "source_url": "https://unsplash.com/photos/a-factory-filled-with-lots-of-orange-machines-8gr6bObQLOI",
         "photographer": "Simon Kadula"
+      },
+      {
+        "name": "Financial Institutions Group (FIG)",
+        "image": {
+          "file": "assets/images/sector-fig.jpg",
+          "optimized_width": 1200,
+          "optimized_height": 900
+        },
+        "alt": "Bank sign in New York City",
+        "source_url": "https://unsplash.com/photos/a-bank-sign-in-front-of-a-building-Wf1opKy4iaI",
+        "photographer": "Oren Elbaz"
+      },
+      {
+        "name": "Real Estate, Gaming & Lodging (REGAL)",
+        "image": {
+          "file": "assets/images/sector-regal.jpg",
+          "optimized_width": 1200,
+          "optimized_height": 900
+        },
+        "alt": "New Yorker Hotel in the New York City skyline",
+        "source_url": "https://unsplash.com/photos/new-yorker-hotel-sign-in-new-york-qEDc1HQmKS0",
+        "photographer": "Keithen"
       }
     ],
     "pitch_returns_note": "Returns as of November 30, 2026",
