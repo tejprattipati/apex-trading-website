@@ -1515,7 +1515,7 @@
         "closing_date": "2026-12-09",
         "price_source": "https://finance.yahoo.com/quote/PLTR/history/",
         "return_precision": 2,
-        "return_label": "Since pitch"
+        "return_label": "Return since pitch"
       },
       {
         "company": "Glaukos Corporation",
