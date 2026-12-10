@@ -10,7 +10,7 @@ STYLE_VERSION = sha256((ROOT / 'assets/style.css').read_bytes()).hexdigest()[:12
 FONTS_VERSION = sha256((ROOT / 'assets/fonts/fonts.css').read_bytes()).hexdigest()[:12]
 SCRIPT_VERSION = sha256((ROOT / 'assets/main.js').read_bytes()).hexdigest()[:12]
 FAVICON_VERSION = sha256((ROOT / 'assets/favicon.svg').read_bytes()).hexdigest()[:12]
-INTEREST = D['links']['INTEREST FORM']
+INTEREST = 'interest/'
 APPLICATION = D['links']['APPLICATION']
 INSTAGRAM = D['links']['Instagram']
 LOGO = D['branding']['preferred_white_wordmark']['file']
@@ -20,7 +20,7 @@ def image(asset, alt, cls='', eager=False, extra=''):
     return f'<img src="{asset["file"]}" alt="{e(alt)}" class="{cls}" width="{asset.get("optimized_width",800)}" height="{asset.get("optimized_height",600)}" loading="{"eager" if eager else "lazy"}" {extra}>'
 
 def ext(url, label, cls=''):
-    return f'<a class="{cls}" href="{url}" target="_blank" rel="noopener">{label}</a>'
+    return f'<a class="{cls}" href="{url}"{' target="_blank" rel="noopener"' if url.startswith("http") else ""}>{label}</a>'
 
 def header(page):
     links=''.join(f'<a href="{"./" if path == "index.html" else path}"'+(' aria-current="page"' if path==page else '')+f'>{name}</a>' for path,name in PAGES)
@@ -176,6 +176,10 @@ def prospective(show_fund_examples=False):
     return page
 
 
+
+def interest_page():
+    return subhero('Winter 2027 / Recruitment','Get to know<br><em>ATG.</em>','Join our interest list for updates on recruitment events and application details.')+'''<section class="section wrap interest-section"><div class="interest-intro"><p class="eyebrow">Winter 2027</p><h2>Stay in<br><em>the loop.</em></h2><p>Let us know you’re interested. Confirmation will be sent to your email address.</p></div><form class="interest-form" id="interest-form" method="post" target="interest-result" action=""><div class="interest-fields"><label>First name<input name="first_name" autocomplete="given-name" maxlength="80" required></label><label>Last name<input name="last_name" autocomplete="family-name" maxlength="80" required></label><label>Uniqname<input name="uniqname" autocomplete="username" pattern="[A-Za-z][A-Za-z0-9]{1,7}" maxlength="8" aria-describedby="uniq-hint" required><small id="uniq-hint">Your confirmation will go to uniqname@umich.edu.</small></label><label>Major<input name="major" maxlength="120" required></label><label class="interest-full">Grade<select name="grade" required><option value="">Select your grade</option><option>Freshman</option><option>Sophomore</option><option>Exchange</option></select></label></div><label class="interest-honeypot" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><input type="hidden" name="origin"><input type="hidden" name="request_id"><button class="button dark" type="submit">Join the interest list <span aria-hidden="true">↗</span></button><p class="interest-status" role="status" aria-live="polite"></p></form><iframe class="interest-response" name="interest-result" title="Form submission result"></iframe></section><script src="assets/interest.js" defer></script>'''
+
 def leadership():
     existing=about()
     hero=existing.split('<nav class="section-nav',1)[0].replace('The University of Michigan’s premier student investment organization. Built around real-world experience, professional growth, and the people who make it possible.', 'Meet the student leaders who guide ATG’s investment fund, education, professional development, and community.')
@@ -204,15 +208,15 @@ def document(page,title,content):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1d33"><title>{title} — Apex Trading Group | University of Michigan</title><meta name="description" content="{e(DESCRIPTIONS.get(page,DESCRIPTIONS['index.html']))}"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v={FAVICON_VERSION}"><link rel="stylesheet" href="assets/fonts/fonts.css?v={FONTS_VERSION}"><link rel="stylesheet" href="assets/style.css?v={STYLE_VERSION}"></head><body id="top">{header(page)}<main id="main">{content}</main>{footer(page)}<script src="assets/main.js?v={SCRIPT_VERSION}" defer></script></body></html>'''
 
 def clean_page_links(html):
-    for name in ('about','team-1','leadership','investment-fund','placement','prospective-members'):
+    for name in ('about','team-1','leadership','investment-fund','placement','prospective-members','interest'):
         html=html.replace(f'href="{name}.html',f'href="{name}/')
     return html
 
-for path,title,render in [('index.html','Home',home),('about.html','About',about),('leadership.html','Leadership',leadership),('investment-fund.html','Investment Fund',investment_fund),('placement.html','Alumni & Placements',alumni_placement),('prospective-members.html','Membership Experience',prospective)]:
+for path,title,render in [('index.html','Home',home),('about.html','About',about),('leadership.html','Leadership',leadership),('investment-fund.html','Investment Fund',investment_fund),('placement.html','Alumni & Placements',alumni_placement),('prospective-members.html','Membership Experience',prospective),('interest.html','W27 Interest Form',interest_page)]:
     (ROOT/path).write_text(clean_page_links(document(path,title,render())))
 
 # Preserve the original Wix slugs on both project and custom-domain Pages sites.
-for alias,target in [('team-1','about.html'),('about','about.html'),('placement','placement.html'),('prospective-members','prospective-members.html'),('leadership','leadership.html'),('investment-fund','investment-fund.html')]:
+for alias,target in [('team-1','about.html'),('about','about.html'),('placement','placement.html'),('prospective-members','prospective-members.html'),('leadership','leadership.html'),('investment-fund','investment-fund.html'),('interest','interest.html')]:
     folder=ROOT/alias;folder.mkdir(exist_ok=True)
     text=(ROOT/target).read_text().replace('<head>','<head><base href="../">',1).replace('href="#',f'href="{target.removesuffix(chr(46)+"html")}/#')
     (folder/'index.html').write_text(text)
