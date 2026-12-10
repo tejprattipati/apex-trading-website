@@ -96,7 +96,15 @@
 @media(max-width:1100px){.fund-summary{justify-self:center;max-width:370px}.fund-summary strong{font-size:clamp(3.5rem,10vw,5rem)}}
 
 @media(min-width:1101px){.sector-grid-layout{grid-template-columns:minmax(150px,.72fr) minmax(390px,1.85fr) minmax(350px,1.55fr);gap:24px}.fund-summary{display:flex;align-items:center;gap:18px;padding:0}.fund-visual{min-width:0;flex:1}.fund-summary:has(.fund-examples){width:100%}}
-.fund-summary strong{font-size:clamp(4.1rem,6vw,8.3rem);letter-spacing:-.055em}.desk-symbols{max-width:288px;gap:12px}.desk-symbols span{height:35px}.fund-examples{text-align:left;min-width:145px;max-width:195px}.fund-examples>p{font-size:13px;line-height:1.5;font-weight:600;color:#f3f6f9;margin-bottom:14px}.fund-examples .button{display:flex;font-size:11px;padding:10px 12px;gap:12px;margin-top:10px}.fund-examples .button:hover{color:var(--navy)}
+.fund-summary strong{font-size:clamp(4.1rem,6vw,8.3rem);letter-spacing:-.055em}.desk-symbols{max-width:288px;gap:12px}.desk-symbols span{height:35px}.fund-examples{text-align:left;min-width:145px;max-width:195px}.fund-examples>p{font-size:13px;line-height:1.5;font-weight:600;color:#f3f6f9;margin-bottom:14px}.fund-examples .button{display:flex;font-size:11px;padding:10px 12px;gap:12px;margin-top:10px}.fund-examples .button:hover,.fund-examples .button:focus-visible{background:var(--silver);border-color:var(--silver);color:var(--navy)}
 @media(max-width:1100px){.fund-summary{max-width:570px;display:flex;align-items:center;justify-content:center;gap:32px}.fund-summary strong{font-size:clamp(4.4rem,10vw,7rem)}.fund-visual{min-width:0}.fund-examples{flex:0 1 180px}}
 @media(max-width:600px){.fund-summary{flex-direction:column;gap:22px}.fund-examples{text-align:center;max-width:260px;width:100%}.fund-examples .button{width:100%}}
 @media(min-width:1101px){.sector-grid-layout{grid-template-columns:minmax(150px,.65fr) minmax(350px,1.55fr) minmax(440px,2fr)}.fund-summary strong{font-size:clamp(4.8rem,8vw,8.3rem)}}
+
+/* Give the sample pitch and fund section room to breathe. */
+.fund-examples{max-width:220px}
+.fund-examples>p{font-size:15px;line-height:1.5;margin-bottom:18px}
+.fund-examples .button{font-size:12px;padding:12px 14px;margin-top:12px}
+@media(min-width:1101px){.sector-grid-layout{gap:36px}.fund-summary{gap:28px}.fund-examples{border-left:1px solid #788fa5;padding-left:20px;min-width:165px}}
+@media(min-width:1101px){.sector-grid-layout{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px 48px}.sector-grid-intro{grid-column:1/-1;max-width:800px}.sector-grid-intro h2 br{display:none}.sector-grid-intro h2 em:before{content:' '}.fund-summary{flex-wrap:wrap;justify-content:center}.fund-visual{flex:1 1 220px}.fund-examples{flex:1 1 165px}}
+@media(max-width:1100px){.fund-summary{flex-wrap:wrap}}
