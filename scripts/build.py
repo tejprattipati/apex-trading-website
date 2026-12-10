@@ -34,7 +34,7 @@ def footer(page):
     if page=='prospective-members.html':
         actions=f'''<div class="prospective-actions">{ext(APPLICATION,'<span>View the application</span><span aria-hidden="true">↗</span>','button')}{ext(INTEREST,'<span>W27 Interest Form</span><span aria-hidden="true">↗</span>','button')}</div>'''
     return f'''<section class="join-band"><div class="wrap join-inner"><div><p class="eyebrow light">Your next chapter</p><h2>Build your future.<br><em>Find your people.</em></h2></div><div><p>Curious about investing? Get to know ATG.</p>{actions}</div></div></section>
-    <footer class="site-footer"><div class="wrap footer-main"><a class="footer-brand" href="index.html"><img src="{LOGO}" alt="Apex Trading Group" width="150" height="80"><span>Built by students, for students.<br>University of Michigan · Ann Arbor</span></a><div><p class="eyebrow light">Explore</p>{''.join(f'<a href="{path}">{name}</a>' for path,name in PAGES)}</div><div><p class="eyebrow light">Get in touch</p><a href="mailto:atgeboard26@umich.edu">atgeboard26@umich.edu</a>{ext(INSTAGRAM,'Instagram ↗')}{ext(INTEREST,'W27 Interest Form ↗')}{ext(APPLICATION,'Application ↗')}</div></div><div class="wrap footer-bottom"><span>© 2026 Apex Trading Group</span><span>Est. 2014 — Ann Arbor, MI</span><a href="#top">Back to top ↑</a></div></footer>'''
+    <footer class="site-footer"><div class="wrap footer-main"><a class="footer-brand" href="index.html"><img src="{LOGO}" alt="Apex Trading Group" width="150" height="80"></a><div><p class="eyebrow light">Explore</p>{''.join(f'<a href="{path}">{name}</a>' for path,name in PAGES)}</div><div><p class="eyebrow light">Get in touch</p>{ext(INSTAGRAM,'Instagram ↗')}{ext(INTEREST,'W27 Interest Form ↗')}{ext(APPLICATION,'Application ↗')}</div></div><div class="wrap footer-bottom"><span>© 2026 Apex Trading Group</span><span>Est. 2014 — Ann Arbor, MI</span><a href="#top">Back to top ↑</a></div></footer>'''
 
 def stats():
     return '''<section id="at-a-glance" class="stats wrap" aria-label="ATG at a glance"><div><strong>60<span>+</span></strong><p>Active members</p></div><div><strong>150<span>+</span></strong><p>Alumni</p></div><div><strong>$25,000</strong><p>Assets under management</p></div><div><strong>100<span>%</span></strong><p>Full-time placement</p></div></section>'''
@@ -141,7 +141,7 @@ def pitch_highlights():
         gain=p['return_percent'] if 'return_percent' in p else (p['closing_price']/(p['baseline_price'] if 'baseline_price' in p else p['pitch_price'])-1)*100
         precision=p.get('return_precision',1)
         rows+=f'''<article class="pitch-result"><div><p class="pitch-ticker">{e(p['ticker'])} <span>· {e(p['pitch_term'])}</span></p><h4>{e(p['company'])}</h4></div><div><strong>{gain:+.{precision}f}%</strong><p>{e(p.get('return_label','Price return since pitch'))}</p></div></article>'''
-    return f'''<div class="pitch-highlights"><p class="eyebrow">Selected pitch highlights</p>{rows}<p class="returns-date">{e(D['prospective_members']['pitch_returns_note'])}</p><p class="returns-date">{e(D['prospective_members']['pitch_returns_basis'])}</p></div>'''
+    return f'''<div class="pitch-highlights"><p class="eyebrow">Selected pitch highlights</p>{rows}</div>'''
 
 def prospective():
     experiences=''
