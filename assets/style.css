@@ -146,3 +146,5 @@
 .desk-section-content{min-width:0}
 .desk-section-content .sector-card-grid{margin-top:30px}
 @media(min-width:1101px){.desk-section-content{grid-column:1;grid-row:1}.desk-section-content .sector-grid-intro{grid-column:auto;grid-row:auto}.desk-section-content .sector-grid-intro h2 br{display:block}.desk-section-content .sector-grid-intro h2 em:before{content:none}.desk-section-content .sector-card-grid{grid-column:auto;grid-row:auto}.sector-grid-layout .fund-summary{grid-column:2;grid-row:1}}
+.subhero:has(+ .sector-grid-section){padding-bottom:calc(var(--space-section) / 2)}
+.subhero + .sector-grid-section{padding-top:calc(var(--space-section) / 2)}
