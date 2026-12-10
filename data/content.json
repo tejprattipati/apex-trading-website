@@ -112,7 +112,7 @@
     },
     {
       "name": "Eddie Chen",
-      "role": "VP Investments / Portfolio Management",
+      "role": "VP Investments",
       "photo": {
         "name": "edward-chen",
         "category": "headshot",
@@ -184,72 +184,6 @@
         "file": "assets/images/grant-fidel.jpg",
         "optimized_width": 1101,
         "optimized_height": 1639
-      }
-    }
-  ],
-  "chairs_and_sector_heads": [
-    {
-      "name": "Emanuel Rodriguez",
-      "role": "DEI Chair",
-      "photo": {
-        "name": "emanuel-rodriguez",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_f720203b5575460a84b0e212efd49cb3~mv2.jpg",
-        "source_alt": "IMG_7354.JPG",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 12,
-        "optimized_width": 648,
-        "optimized_height": 899,
-        "file": "assets/images/emanuel-rodriguez.webp"
-      }
-    },
-    {
-      "name": "Shivam Shah",
-      "role": "Deliverable Quality Chair",
-      "photo": {
-        "name": "shivam-shah",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_824aad467f9843df9c1c4fa732100597~mv2.jpeg",
-        "source_alt": "shivams.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 13,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/shivam-shah.webp"
-      }
-    },
-    {
-      "name": "Shailey Patel",
-      "role": "Marketing Chair",
-      "photo": {
-        "name": "shailey-patel",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_47fa792ac1c64c85877c0b9605616608~mv2.jpeg",
-        "source_alt": "shailey.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 14,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/shailey-patel.webp"
-      }
-    },
-    {
-      "name": "Charlie Sebestyen",
-      "role": "Finance Chair",
-      "photo": {
-        "name": "charlie-sebestyen",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_d7764fbab4824789a60ca9083c29db7a~mv2.jpg",
-        "source_alt": "IMG_4638.JPG",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 8,
-        "optimized_width": 599,
-        "optimized_height": 900,
-        "file": "assets/images/charlie-sebestyen.webp"
       }
     }
   ],

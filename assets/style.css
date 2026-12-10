@@ -62,3 +62,5 @@
 /* Match the pillar frames to the podium photo with its top 20% cropped away. */
 .pillar-photo img{height:auto;aspect-ratio:5/3;object-position:center bottom}
 #pillar-1 .pillar-photo img{object-position:center 65%}
+
+#executive-board .person-info>p{font-size:13px}
