@@ -122,3 +122,29 @@
 .fund-visual{flex:0 1 auto;width:100%}
 .fund-examples{flex:0 1 auto;width:100%;max-width:260px;text-align:center;border-left:0;border-top:1px solid #788fa5;padding:20px 0 0}
 @media(min-width:1101px){.fund-summary{align-items:center}}
+
+/* Experience cards: full-width, clearly expandable, and responsive. */
+.experience-layout{display:block}
+.experience-layout>div:first-child{margin-bottom:46px}
+.experience-layout>div:first-child .lead{max-width:680px}
+.experience-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:transparent;border:0;box-shadow:none;padding:0;align-items:start}
+.experience-list>.eyebrow{grid-column:1/-1;margin-bottom:5px}
+.experience-row,.experience-row:last-child{min-width:0;background:#fff;border:1px solid #d4dde5;box-shadow:0 5px 20px rgba(11,29,51,.035)}
+.experience-row summary{padding:22px;gap:16px}
+.experience-row summary:hover{background:#f1f5f8}
+.experience-row .disclosure{background:#edf2f6;color:var(--navy);border-color:#aebdca}
+.experience-row>p{padding:0 26px 24px;font-size:15px}
+.experience-row .sector-jump{margin:0 26px 24px}
+.experience-row .pitch-highlights{margin:0 26px 24px}
+@media(max-width:760px){.experience-layout>div:first-child{margin-bottom:36px}.experience-list{grid-template-columns:1fr;gap:12px;padding:0}.experience-row summary{padding:18px}.experience-row>p{padding:0 20px 20px}.experience-row .pitch-highlights,.experience-row .sector-jump{margin-left:20px;margin-right:20px}}
+@media(min-width:761px){.experience-list{display:block;columns:2;column-gap:14px}.experience-list>.eyebrow{column-span:all}.experience-row{display:inline-block;vertical-align:top;width:100%;break-inside:avoid;margin-bottom:14px}}
+.fund-desks p{font-size:18px}
+.desk-symbols{max-width:400px;gap:14px}
+.desk-symbols span{height:52px;font-size:clamp(11px,1vw,16px)}
+.fund-examples{max-width:350px}
+.fund-examples>p{font-size:22.5px}
+.fund-examples .button{font-size:18px;padding:15px 18px}
+@media(max-width:600px){.fund-desks p{font-size:16px}.desk-symbols{gap:8px}.desk-symbols span{font-size:clamp(10px,3vw,15px);height:48px}.fund-examples>p{font-size:21px}.fund-examples .button{font-size:16px}}
+.desk-section-content{min-width:0}
+.desk-section-content .sector-card-grid{margin-top:30px}
+@media(min-width:1101px){.desk-section-content{grid-column:1;grid-row:1}.desk-section-content .sector-grid-intro{grid-column:auto;grid-row:auto}.desk-section-content .sector-grid-intro h2 br{display:block}.desk-section-content .sector-grid-intro h2 em:before{content:none}.desk-section-content .sector-card-grid{grid-column:auto;grid-row:auto}.sector-grid-layout .fund-summary{grid-column:2;grid-row:1}}
