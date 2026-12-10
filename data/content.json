@@ -1404,7 +1404,7 @@
       },
       {
         "title": "Sector Teams",
-        "description": "Members join one of seven investment desks to develop sector-specific expertise."
+        "description": "Members join one of six investment desks to develop sector-specific expertise."
       },
       {
         "title": "Education",
@@ -1430,11 +1430,10 @@
     "sectors": [
       "Technology, Media, & Telecommunications",
       "Healthcare",
-      "Global Equities",
       "Industrials/Energy",
       "Fixed Income / Special Situations",
-      "Financial Institutions Group",
-      "Real Estate, Gaming & Lodging"
+      "Real Estate, Gaming & Lodging",
+      "Global Equities"
     ],
     "sector_cards": [
       {
@@ -1446,17 +1445,6 @@
         },
         "alt": "Processor chip surrounded by glowing blue circuits",
         "source": "Image supplied by the site owner"
-      },
-      {
-        "name": "Global Equities",
-        "image": {
-          "file": "assets/images/sector-global-equities.jpg",
-          "optimized_width": 1200,
-          "optimized_height": 900
-        },
-        "alt": "Looking upward between glass skyscrapers in Manhattan",
-        "source_url": "https://unsplash.com/photos/looking-up-at-tall-buildings-in-a-city-4u1KnDTN0DI",
-        "photographer": "Sofia Cancela"
       },
       {
         "name": "Fixed Income / Special Situations",
@@ -1492,17 +1480,6 @@
         "photographer": "Simon Kadula"
       },
       {
-        "name": "Financial Institutions Group (FIG)",
-        "image": {
-          "file": "assets/images/sector-fig.jpg",
-          "optimized_width": 1200,
-          "optimized_height": 900
-        },
-        "alt": "Bank sign in New York City",
-        "source_url": "https://unsplash.com/photos/a-bank-sign-in-front-of-a-building-Wf1opKy4iaI",
-        "photographer": "Oren Elbaz"
-      },
-      {
         "name": "Real Estate, Gaming & Lodging (REGAL)",
         "image": {
           "file": "assets/images/sector-regal.jpg",
@@ -1512,6 +1489,17 @@
         "alt": "New Yorker Hotel in the New York City skyline",
         "source_url": "https://unsplash.com/photos/new-yorker-hotel-sign-in-new-york-qEDc1HQmKS0",
         "photographer": "Keithen"
+      },
+      {
+        "name": "Global Equities",
+        "image": {
+          "file": "assets/images/sector-global-equities.jpg",
+          "optimized_width": 1200,
+          "optimized_height": 900
+        },
+        "alt": "Looking upward between glass skyscrapers in Manhattan",
+        "source_url": "https://unsplash.com/photos/looking-up-at-tall-buildings-in-a-city-4u1KnDTN0DI",
+        "photographer": "Sofia Cancela"
       }
     ],
     "pitch_returns_note": "Returns as of November 30, 2026",

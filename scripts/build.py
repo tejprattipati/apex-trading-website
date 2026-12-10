@@ -152,7 +152,7 @@ def prospective():
     sectors=''.join(f'<article class="sector-card"><div class="sector-card-image">{image(s["image"],s["alt"])}<span>0{i+1}</span></div><h3>{e(s["name"])}</h3></article>' for i,s in enumerate(D['prospective_members']['sector_cards']))
     return subhero('Prospective members','Your curiosity.<br><em>Our collective edge.</em>','The ATG experience connects practical investing, personal mentorship, and a community ready to grow with you.')+f'''
     <section class="section wrap experience-layout"><div><p class="eyebrow">The ATG experience</p><h2>Learn by doing.<br><em>Grow with others.</em></h2><p class="lead">New members join a sector team, develop investment pitches, and build a foundation in finance through our education program. Mentorship, résumé and interview preparation, and networking guidance support each step of recruiting, while club events and the New York Trek bring the experience beyond the classroom.</p></div><div class="experience-list"><p class="eyebrow">New member experience</p>{experiences}</div></section>
-    <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Our investment<br><em>sectors.</em></h2><p>Seven investment desks. Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.</p></div><div class="sector-card-grid">{sectors}</div></div></section>
+    <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Our investment<br><em>sectors.</em></h2><p>Six investment desks. Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.</p></div><div class="sector-card-grid">{sectors}</div></div></section>
     {recruitment(show_interest=False)}'''
 
 
@@ -186,7 +186,7 @@ DESCRIPTIONS={
  'investment-fund.html':'Explore ATG investment sectors and pitch highlights.',
  'about.html':'Meet the executive board of Apex Trading Group at the University of Michigan.',
  'placement.html':'Explore Apex Trading Group’s alumni network, firm placements, and recent placement for the classes of 2026, 2027, and 2028.',
- 'prospective-members.html':'Discover the ATG new member experience, seven investment sectors, and Winter 2027 recruitment schedule.'}
+ 'prospective-members.html':'Discover the ATG new member experience, six investment sectors, and Winter 2027 recruitment schedule.'}
 
 def document(page,title,content):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1d33"><title>{title} — Apex Trading Group | University of Michigan</title><meta name="description" content="{e(DESCRIPTIONS.get(page,DESCRIPTIONS['index.html']))}"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v={FAVICON_VERSION}"><link rel="stylesheet" href="assets/fonts/fonts.css?v={FONTS_VERSION}"><link rel="stylesheet" href="assets/style.css?v={STYLE_VERSION}"></head><body id="top">{header(page)}<main id="main">{content}</main>{footer(page)}<script src="assets/main.js?v={SCRIPT_VERSION}" defer></script></body></html>'''
