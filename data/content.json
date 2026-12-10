@@ -86,6 +86,8 @@
   "board": [
     {
       "name": "Tej Prattipati",
+      "email": "tprattip@umich.edu",
+      "linkedin": "https://www.linkedin.com/in/tejprattipati/",
       "role": "President",
       "photo": {
         "name": "tej-prattipati-new",
@@ -98,6 +100,8 @@
     },
     {
       "name": "Chris Louie",
+      "email": "crlouie@umich.edu",
+      "linkedin": "https://www.linkedin.com/in/crlouie/",
       "role": "VP Education",
       "photo": {
         "name": "chris-louie",
@@ -112,6 +116,8 @@
     },
     {
       "name": "Eddie Chen",
+      "email": "edjchen@umich.edu",
+      "linkedin": "https://www.linkedin.com/in/edjchen/",
       "role": "VP Investments",
       "photo": {
         "name": "edward-chen",
@@ -128,6 +134,7 @@
     },
     {
       "name": "Matthew Hunt",
+      "email": "matthunt@umich.edu",
       "role": "VP External Relations",
       "photo": {
         "name": "matthew-hunt",
@@ -144,6 +151,7 @@
     },
     {
       "name": "Ava Goldsmith",
+      "email": "avabgold@umich.edu",
       "role": "VP Internal Relations",
       "photo": {
         "name": "ava-goldsmith",
@@ -160,6 +168,7 @@
     },
     {
       "name": "Amelia Kayi",
+      "email": "akayi@umich.edu",
       "role": "VP Operations",
       "photo": {
         "name": "amelia-kayi",
@@ -176,6 +185,7 @@
     },
     {
       "name": "Grant Fidel",
+      "email": "gfidel@umich.edu",
       "role": "VP Recruitment",
       "photo": {
         "name": "grant-fidel",

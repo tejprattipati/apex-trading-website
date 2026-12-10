@@ -110,7 +110,10 @@ def people(entries):
         if photo.get('zoom'): styles.append(f"--photo-zoom:{photo['zoom']}")
         if photo.get('position'): styles.append(f"object-position:{photo['position']}")
         photo_style=f'style="{e(";".join(styles))}"' if styles else ''
-        cards+=f'''<article class="person reveal"><div class="person-photo">{image(person['photo'],person['name'],extra=photo_style)}</div><div class="person-info"><p>{e(person['role'])}{f"<br>{e(person['secondary_role'])}" if person.get('secondary_role') else ''}</p><h3>{e(person['name'])}</h3>{f'<a href="mailto:{email}">{email} <span>↗</span></a>' if email else ''}</div></article>'''
+        linkedin=person.get('linkedin')
+        linkedin_icon=(f'<a class="linkedin-icon" href="{e(linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="{e(person["name"])} on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52C22 2.68 21.31 2 20.45 2zM7.93 18.75H4.98V9.2h2.95v9.55zM6.45 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42zm12.31 10.85h-2.94V14.1c0-1.11-.02-2.53-1.55-2.53-1.55 0-1.79 1.21-1.79 2.45v4.73H9.54V9.2h2.82v1.3h.04c.39-.74 1.35-1.52 2.78-1.52 2.97 0 3.52 1.95 3.52 4.49v5.28z"/></svg></a>') if linkedin else ''
+        email_icon=(f'<a class="contact-icon email-icon" href="mailto:{e(email)}" aria-label="Email {e(person["name"])}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 6 8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>') if email else ''
+        cards+=f'''<article class="person reveal"><div class="person-photo">{image(person['photo'],person['name'],extra=photo_style)}</div><div class="person-info"><p>{e(person['role'])}{f"<br>{e(person['secondary_role'])}" if person.get('secondary_role') else ''}</p><h3>{e(person['name'])}</h3><div class="person-links">{linkedin_icon}{email_icon}</div></div></article>'''
     return f'<div class="people-grid">{cards}</div>'
 
 def about():

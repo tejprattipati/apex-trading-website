@@ -187,3 +187,13 @@
   #executive-board .people-grid>.person{width:auto;min-width:0;grid-column:span 3}
   #executive-board .people-grid>.person:nth-child(-n+3){grid-column:span 4}
 }
+
+.person-info>a.linkedin-icon{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-top:12px;padding:0;border:0;color:var(--navy)}
+.person-info>a.linkedin-icon svg{display:block;width:24px;height:24px}
+.person-info>a.linkedin-icon:hover{color:#42627f}
+
+.person-links{display:flex;align-items:center;gap:12px;margin-top:12px;color:var(--navy)}
+.person-links a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;color:var(--navy)}
+.person-links a svg{display:block;width:24px;height:24px}
+.person-links a:hover{color:#42627f}
+#executive-board .person-info>p{font-size:clamp(11px,1.4vw,18px);line-height:1.4;letter-spacing:.04em}
