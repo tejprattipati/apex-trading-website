@@ -1507,15 +1507,15 @@
         "ticker": "PLTR",
         "pitch_term": "February 2024",
         "pitch_provenance": "Pitch month and continuing portfolio holding provided by ATG.",
-        "baseline_price": 16.03,
-        "baseline_date": "2024-02-01",
-        "baseline_type": "February 2024 intraday low",
-        "baseline_source": "https://www.statmuse.com/money/ask/pltr-stock-price-by-month-2024",
+        "baseline_price": 25.53,
+        "baseline_date": "2024-02-12",
+        "baseline_type": "February 2024 intraday high",
+        "baseline_source": "https://www.statmuse.com/money/ask/pltr-stock-price-february-2024",
         "closing_price": 188.41,
         "closing_date": "2026-12-09",
         "price_source": "https://finance.yahoo.com/quote/PLTR/history/",
         "return_precision": 2,
-        "return_label": "Since February 2024 low"
+        "return_label": "Since pitch"
       },
       {
         "company": "Glaukos Corporation",
