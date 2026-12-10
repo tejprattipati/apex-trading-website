@@ -14,7 +14,7 @@ INTEREST = D['links']['INTEREST FORM']
 APPLICATION = D['links']['APPLICATION']
 INSTAGRAM = D['links']['Instagram']
 LOGO = D['branding']['preferred_white_wordmark']['file']
-PAGES = [('index.html','Home'),('about.html','About'),('placement.html','Placement'),('prospective-members.html','Prospective members')]
+PAGES = [('index.html','Home'),('who-we-are.html','Who We Are'),('prospective-members.html','Membership Experience'),('investment-fund.html','Investment Fund'),('leadership.html','Leadership'),('placement.html','Alumni & Placements')]
 
 def image(asset, alt, cls='', eager=False, extra=''):
     return f'<img src="{asset["file"]}" alt="{e(alt)}" class="{cls}" width="{asset.get("optimized_width",800)}" height="{asset.get("optimized_height",600)}" loading="{"eager" if eager else "lazy"}" {extra}>'
@@ -154,8 +154,35 @@ def prospective():
     <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Our investment<br><em>sectors.</em></h2><p>Eight investment desks. Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.</p></div><div class="sector-card-grid">{sectors}</div></div></section>
     {recruitment(show_interest=False)}'''
 
+
+def who_we_are():
+    existing=about()
+    hero=existing.split('<nav class="section-nav',1)[0]
+    pillars_section=existing[existing.index('<section id="pillars"'):existing.index('<section id="mentorship"')]
+    story=home().split('<section class="section wrap story">',1)[1].split('<section class="section pillars-section">',1)[0]
+    return hero+'<section class="section wrap story">'+story+pillars_section
+
+def leadership():
+    existing=about()
+    hero=existing.split('<nav class="section-nav',1)[0]
+    board=existing[existing.index('<section id="executive-board"'):existing.index('<section id="pillars"')]
+    return hero+board
+
+def investment_fund():
+    existing=prospective()
+    sectors=existing[existing.index('<section class="section sector-grid-section"'):existing.index('<section class="section recruitment"')]
+    return subhero('Investment fund','Our investment<br><em>sectors.</em>','Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.')+sectors+f'<section class="section wrap">{pitch_highlights()}</section>'
+
+def alumni_placement():
+    existing=about()
+    mentorship=existing[existing.index('<section id="mentorship"'):]
+    return placement()+mentorship
+
 DESCRIPTIONS={
  'index.html':'Built by students, for students. Apex Trading Group is a student investment organization at the University of Michigan’s Ross School of Business.',
+ 'who-we-are.html':'Learn about Apex Trading Group at the University of Michigan.',
+ 'leadership.html':'Meet the executive board of Apex Trading Group at the University of Michigan.',
+ 'investment-fund.html':'Explore ATG investment sectors and pitch highlights.',
  'about.html':'Meet the executive board of Apex Trading Group at the University of Michigan.',
  'placement.html':'Explore Apex Trading Group’s alumni network, firm placements, and recent placement for the classes of 2026, 2027, and 2028.',
  'prospective-members.html':'Discover the ATG new member experience, eight investment sectors, and Fall 2026 recruitment schedule.'}
@@ -163,7 +190,7 @@ DESCRIPTIONS={
 def document(page,title,content):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1d33"><title>{title} — Apex Trading Group | University of Michigan</title><meta name="description" content="{e(DESCRIPTIONS.get(page,DESCRIPTIONS['index.html']))}"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v={FAVICON_VERSION}"><link rel="stylesheet" href="assets/fonts/fonts.css?v={FONTS_VERSION}"><link rel="stylesheet" href="assets/style.css?v={STYLE_VERSION}"></head><body id="top">{header(page)}<main id="main">{content}</main>{footer(page)}<script src="assets/main.js?v={SCRIPT_VERSION}" defer></script></body></html>'''
 
-for path,title,render in [('index.html','Home',home),('about.html','About',about),('placement.html','Placement',placement),('prospective-members.html','Prospective Members',prospective)]:
+for path,title,render in [('index.html','Home',home),('about.html','About',about),('who-we-are.html','Who We Are',who_we_are),('leadership.html','Leadership',leadership),('investment-fund.html','Investment Fund',investment_fund),('placement.html','Alumni & Placements',alumni_placement),('prospective-members.html','Membership Experience',prospective)]:
     (ROOT/path).write_text(document(path,title,render()))
 
 # Preserve the original Wix slugs on both project and custom-domain Pages sites.
@@ -176,4 +203,4 @@ for alias,target in [('team-1','about.html'),('about','about.html'),('placement'
 notfound=document('404.html','Page not found','<section class="subhero"><div class="wrap"><p class="eyebrow light">404 / Page not found</p><h1>Let’s get you<br><em>back on track.</em></h1><div class="actions"><a class="button" href="index.html">Return home →</a></div></div></section>')
 notfound=notfound.replace('<head>','<head><base href="https://tejprattipati.github.io/apex-trading-website/">',1).replace('href="#','href="index.html#')
 (ROOT/'404.html').write_text(notfound)
-print('Built four pages, legacy URL aliases, and 404 page.')
+print('Built pages, legacy URL aliases, and 404 page.')
