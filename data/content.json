@@ -102,7 +102,7 @@
       "name": "Chris Louie",
       "email": "crlouie@umich.edu",
       "linkedin": "https://www.linkedin.com/in/crlouie/",
-      "role": "VP Education",
+      "role": "VP Professional Development",
       "photo": {
         "name": "chris-louie",
         "category": "headshot",
@@ -130,23 +130,6 @@
         "optimized_width": 800,
         "optimized_height": 800,
         "file": "assets/images/edward-chen.webp"
-      }
-    },
-    {
-      "name": "Matthew Hunt",
-      "email": "matthunt@umich.edu",
-      "role": "VP External Relations",
-      "photo": {
-        "name": "matthew-hunt",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_e5d299b0ae0542d9b7aeecfc21c3f865~mv2.jpeg",
-        "source_alt": "matthunt.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 16,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/matthew-hunt.webp"
       }
     },
     {
@@ -194,6 +177,19 @@
         "file": "assets/images/grant-fidel.jpg",
         "optimized_width": 1101,
         "optimized_height": 1639
+      }
+    },
+    {
+      "name": "Matthew Hunt",
+      "email": "matthunt@umich.edu",
+      "role": "VP External Relations",
+      "photo": {
+        "name": "matthew-hunt-linkedin",
+        "category": "headshot",
+        "source": "User-provided LinkedIn headshot",
+        "file": "assets/images/matthew-hunt-linkedin.jpg",
+        "optimized_width": 400,
+        "optimized_height": 400
       }
     }
   ],
