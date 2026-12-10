@@ -1,5 +1,9 @@
-// Keep the homepage URL clean when someone opens a saved index.html link.
-if(document.querySelector('.hero') && location.pathname.endsWith('/index.html')){history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash)}
+// Keep clean URLs while preserving old page links and anchors.
+if(location.pathname.endsWith('/index.html')){
+  history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash);
+}else if(/\/(?:about|team-1|leadership|investment-fund|placement|prospective-members)\.html$/.test(location.pathname)){
+  location.replace(location.pathname.replace(/\.html$/,'/')+location.search+location.hash);
+}
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('#main-nav');
 toggle?.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));nav.classList.toggle('open',!expanded)});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav?.classList.contains('open')){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.focus()}});

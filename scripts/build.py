@@ -200,13 +200,18 @@ DESCRIPTIONS={
 def document(page,title,content):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1d33"><title>{title} — Apex Trading Group | University of Michigan</title><meta name="description" content="{e(DESCRIPTIONS.get(page,DESCRIPTIONS['index.html']))}"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v={FAVICON_VERSION}"><link rel="stylesheet" href="assets/fonts/fonts.css?v={FONTS_VERSION}"><link rel="stylesheet" href="assets/style.css?v={STYLE_VERSION}"></head><body id="top">{header(page)}<main id="main">{content}</main>{footer(page)}<script src="assets/main.js?v={SCRIPT_VERSION}" defer></script></body></html>'''
 
+def clean_page_links(html):
+    for name in ('about','team-1','leadership','investment-fund','placement','prospective-members'):
+        html=html.replace(f'href="{name}.html',f'href="{name}/')
+    return html
+
 for path,title,render in [('index.html','Home',home),('about.html','About',about),('leadership.html','Leadership',leadership),('investment-fund.html','Investment Fund',investment_fund),('placement.html','Alumni & Placements',alumni_placement),('prospective-members.html','Membership Experience',prospective)]:
-    (ROOT/path).write_text(document(path,title,render()))
+    (ROOT/path).write_text(clean_page_links(document(path,title,render())))
 
 # Preserve the original Wix slugs on both project and custom-domain Pages sites.
-for alias,target in [('team-1','about.html'),('about','about.html'),('placement','placement.html'),('prospective-members','prospective-members.html')]:
+for alias,target in [('team-1','about.html'),('about','about.html'),('placement','placement.html'),('prospective-members','prospective-members.html'),('leadership','leadership.html'),('investment-fund','investment-fund.html')]:
     folder=ROOT/alias;folder.mkdir(exist_ok=True)
-    text=(ROOT/target).read_text().replace('<head>','<head><base href="../">',1).replace('href="#',f'href="{target}#')
+    text=(ROOT/target).read_text().replace('<head>','<head><base href="../">',1).replace('href="#',f'href="{target.removesuffix(chr(46)+"html")}/#')
     (folder/'index.html').write_text(text)
 (ROOT/'team-1.html').write_text((ROOT/'about.html').read_text())
 (ROOT/'.nojekyll').touch()
