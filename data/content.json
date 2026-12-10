@@ -98,7 +98,7 @@
     },
     {
       "name": "Chris Louie",
-      "role": "VP Professional Development",
+      "role": "VP Education",
       "photo": {
         "name": "chris-louie",
         "category": "headshot",
@@ -127,22 +127,6 @@
       }
     },
     {
-      "name": "Ava Goldsmith",
-      "role": "VP Internal Relations",
-      "photo": {
-        "name": "ava-goldsmith",
-        "category": "headshot",
-        "source_url": "https://static.wixstatic.com/media/044a0c_da940d4652ca43848476f9df3b78b4cb~mv2.jpeg",
-        "source_alt": "avag.jpeg",
-        "maxwidth": 900,
-        "page": "about",
-        "source_image_index": 21,
-        "optimized_width": 800,
-        "optimized_height": 800,
-        "file": "assets/images/ava-goldsmith.webp"
-      }
-    },
-    {
       "name": "Matthew Hunt",
       "role": "VP External Relations",
       "photo": {
@@ -156,6 +140,22 @@
         "optimized_width": 800,
         "optimized_height": 800,
         "file": "assets/images/matthew-hunt.webp"
+      }
+    },
+    {
+      "name": "Ava Goldsmith",
+      "role": "VP Internal Relations",
+      "photo": {
+        "name": "ava-goldsmith",
+        "category": "headshot",
+        "source_url": "https://static.wixstatic.com/media/044a0c_da940d4652ca43848476f9df3b78b4cb~mv2.jpeg",
+        "source_alt": "avag.jpeg",
+        "maxwidth": 900,
+        "page": "about",
+        "source_image_index": 21,
+        "optimized_width": 800,
+        "optimized_height": 800,
+        "file": "assets/images/ava-goldsmith.webp"
       }
     },
     {

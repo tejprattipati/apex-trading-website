@@ -181,3 +181,9 @@
 #at-a-glance + .section .section-heading{margin-top:32px;margin-bottom:0}
 
 .home-placement-link{display:flex;justify-content:flex-end;margin-top:14px}
+
+@media(min-width:761px){
+  #executive-board .people-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px 24px}
+  #executive-board .people-grid>.person{width:auto;min-width:0;grid-column:span 3}
+  #executive-board .people-grid>.person:nth-child(-n+3){grid-column:span 4}
+}
