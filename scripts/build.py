@@ -144,13 +144,22 @@ def pitch_highlights():
     return f'''<div class="pitch-highlights"><p class="eyebrow">Selected pitch highlights</p>{rows}</div>'''
 
 def prospective(show_fund_examples=False):
+    sectors=''.join(f'<article class="sector-card"><div class="sector-card-image">{image(s["image"],s["alt"])}<span>0{i+1}</span></div><h3>{e(s["name"])}</h3></article>' for i,s in enumerate(D['prospective_members']['sector_cards']))
     experiences=''
     for i,item in enumerate(D['prospective_members']['experiences']):
         text=item['description'].replace('cold- emailing','cold emailing').replace('bank- specific','bank-specific')
-        extra=pitch_highlights() if item['title']=='Pitches' else ('<a class="text-link sector-jump" href="#investment-sectors">Explore our sectors <span>↓</span></a>' if item['title']=='Sector Teams' else '')
-        experiences+=f'<details class="experience-row"'+(' open' if i==0 else '')+f'><summary><span>0{i+1}</span><h3>{e(item["title"])}</h3><span class="disclosure" aria-hidden="true">+</span></summary><p>{e(text.rstrip('.'))}.</p>{extra}</details>'
+        content=f"<p>{e(text.rstrip('.'))}.</p>"
+        if item['title']=='Pitches':
+            content+=pitch_highlights()
+        elif item['title']=='Sector Teams':
+            content+=f'<div class="experience-sectors sector-card-grid">{sectors}</div>'
+        elif item['title']=='Education':
+            content=('<p>Our comprehensive education program prepares members for recruiting through:</p>'
+                     '<ul class="education-points"><li><strong>Freshman-year education:</strong> All six Breaking Into Wall Street (BIWS) guides before the end of freshman year.</li>'
+                     '<li><strong>Summer education:</strong> Continued learning that builds on that foundation, so members enter sophomore year prepared for technical interviews and recruiting.</li>'
+                     '<li><strong>Recruiting support:</strong> Résumé and cover letter guidance, mock interviews, and networking support.</li></ul>')
+        experiences+=f'<details class="experience-row"'+(' open' if i==0 else '')+f'><summary><span>0{i+1}</span><h3>{e(item["title"])}</h3><span class="disclosure" aria-hidden="true">+</span></summary>{content}</details>'
     example_links="""<div class=\"fund-examples\"><p><b>Vista Energy [NYSE: VIST]</b><br>Sample Pitch</p><a class=\"button outline\" href=\"assets/resources/vista-energy-sample-pitch.pdf\" download>Download PDF <span>↗</span></a><a class=\"button outline\" href=\"assets/resources/vista-energy-sample-model.xlsx\" download>Download Model <span>↗</span></a></div>""" if show_fund_examples else ''
-    sectors=''.join(f'<article class="sector-card"><div class="sector-card-image">{image(s["image"],s["alt"])}<span>0{i+1}</span></div><h3>{e(s["name"])}</h3></article>' for i,s in enumerate(D['prospective_members']['sector_cards']))
     return subhero('Prospective members','Your curiosity.<br><em>Our collective edge.</em>','The ATG experience connects practical investing, personal mentorship, and a community ready to grow with you.')+f'''
     <section class="section wrap experience-layout"><div class="experience-list"><h2 class="experience-title">New member <em>experience.</em></h2>{experiences}</div></section>
     <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="desk-section-content"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Six investment<br><em>desks.</em></h2><p>Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 fund.</p></div><div class="sector-card-grid">{sectors}</div></div><div class="fund-summary"><div class="fund-visual"><p class="eyebrow light">Assets under management</p><strong>$25,000</strong><div class="fund-desks"><p>Six investment desks</p><div class="desk-symbols" aria-label="Six investment desks"><span tabindex="0">TMT</span><span tabindex="0">FIXED INCOME</span><span tabindex="0">HC</span><span tabindex="0">INDUSTRIALS</span><span tabindex="0">REGAL</span><span tabindex="0">GE</span></div></div></div>{example_links}</div></div></section>

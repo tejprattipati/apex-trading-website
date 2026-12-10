@@ -166,3 +166,11 @@
 .hero-bottom>span{font-family:var(--serif);font-weight:600;letter-spacing:.01em;line-height:1.2}
 
 .hero-bottom{justify-content:flex-end}
+.education-points{list-style:none;margin:0 26px 24px;padding:0;border-top:1px solid var(--line)}
+.education-points li{padding:12px 0 12px 18px;border-bottom:1px solid var(--line);position:relative;font-size:15px;line-height:1.6}
+.education-points li:before{content:'•';position:absolute;left:0;color:var(--navy)}
+.experience-sectors{margin:0 26px 26px;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px}
+.experience-sectors .sector-card h3{color:var(--navy);font-size:12px;margin-top:9px;line-height:1.35;overflow-wrap:anywhere}
+.experience-sectors .sector-card h3:after{margin-top:8px}
+.experience-sectors .sector-card-image>span{font-size:17px;padding:3px 8px}
+@media(max-width:600px){.experience-sectors{margin:0 20px 20px;grid-template-columns:repeat(2,minmax(0,1fr))}.education-points{margin:0 20px 20px}}
