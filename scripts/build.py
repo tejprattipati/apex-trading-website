@@ -143,16 +143,17 @@ def pitch_highlights():
         rows+=f'''<article class="pitch-result"><div><p class="pitch-ticker">{e(p['ticker'])} <span>· {e(p['pitch_term'])}</span></p><h4>{e(p['company'])}</h4></div><div><strong>{gain:+.{precision}f}%</strong><p>{e(p.get('return_label','Price return since pitch'))}</p></div></article>'''
     return f'''<div class="pitch-highlights"><p class="eyebrow">Selected pitch highlights</p>{rows}</div>'''
 
-def prospective():
+def prospective(show_fund_examples=False):
     experiences=''
     for i,item in enumerate(D['prospective_members']['experiences']):
         text=item['description'].replace('cold- emailing','cold emailing').replace('bank- specific','bank-specific')
         extra=pitch_highlights() if item['title']=='Pitches' else ('<a class="text-link sector-jump" href="#investment-sectors">Explore our sectors <span>↓</span></a>' if item['title']=='Sector Teams' else '')
         experiences+=f'<details class="experience-row"'+(' open' if i==0 else '')+f'><summary><span>0{i+1}</span><h3>{e(item["title"])}</h3><span class="disclosure" aria-hidden="true">+</span></summary><p>{e(text.rstrip('.'))}.</p>{extra}</details>'
+    example_links="""<div class=\"fund-examples\"><p>Vista Energy [NYSE: VIST] - Sample Pitch</p><a class=\"button outline\" href=\"assets/resources/vista-energy-sample-pitch.pdf\" download>Download PDF <span>↗</span></a><a class=\"button outline\" href=\"assets/resources/vista-energy-sample-model.xlsx\" download>Download Model <span>↗</span></a></div>""" if show_fund_examples else ''
     sectors=''.join(f'<article class="sector-card"><div class="sector-card-image">{image(s["image"],s["alt"])}<span>0{i+1}</span></div><h3>{e(s["name"])}</h3></article>' for i,s in enumerate(D['prospective_members']['sector_cards']))
     return subhero('Prospective members','Your curiosity.<br><em>Our collective edge.</em>','The ATG experience connects practical investing, personal mentorship, and a community ready to grow with you.')+f'''
     <section class="section wrap experience-layout"><div><p class="eyebrow">The ATG experience</p><h2>Learn by doing.<br><em>Grow with others.</em></h2><p class="lead">New members join a sector team, develop investment pitches, and build a foundation in finance through our education program. Mentorship, résumé and interview preparation, and networking guidance support each step of recruiting, while club events and the New York Trek bring the experience beyond the classroom.</p></div><div class="experience-list"><p class="eyebrow">New member experience</p>{experiences}</div></section>
-    <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Our investment<br><em>sectors.</em></h2><p>Six investment desks. Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.</p></div><div class="sector-card-grid">{sectors}</div><div class="fund-summary"><p class="eyebrow light">Assets under management</p><strong>$25,000</strong><div class="fund-desks"><p>Six investment desks</p><div class="desk-symbols" role="img" aria-label="Six investment desks"><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div></div></section>
+    <section class="section sector-grid-section" id="investment-sectors"><div class="wrap sector-grid-layout"><div class="sector-grid-intro"><p class="eyebrow light">Sector teams</p><h2>Our investment<br><em>sectors.</em></h2><p>Six investment desks. Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.</p></div><div class="sector-card-grid">{sectors}</div><div class="fund-summary"><div class="fund-visual"><p class="eyebrow light">Assets under management</p><strong>$25,000</strong><div class="fund-desks"><p>Six investment desks</p><div class="desk-symbols" role="img" aria-label="Six investment desks"><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div>{example_links}</div></div></section>
     {recruitment(show_interest=False)}'''
 
 
@@ -163,7 +164,7 @@ def leadership():
     return hero+board
 
 def investment_fund():
-    existing=prospective()
+    existing=prospective(show_fund_examples=True)
     sectors=existing[existing.index('<section class="section sector-grid-section"'):existing.index('<section class="section recruitment"')]
     return subhero('Investment fund','Our investment<br><em>sectors.</em>','Members develop investment pitches and present them to our 60-person club. The Investment Committee votes on which ideas to add to ATG’s $25,000 long-only equity fund.')+sectors+f'<section class="section wrap">{pitch_highlights()}</section>'
 
