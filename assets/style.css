@@ -212,3 +212,6 @@
 .join-inner>div:last-child>p{font-size:clamp(16px,1.8vw,18.2px)}
 .join-inner>div:last-child>a.button{font-size:15.6px;padding:20.8px 32.5px;gap:46.8px;max-width:100%}
 @media(max-width:760px){.join-inner>div:last-child>a.button{gap:24px;padding:18px 24px}}
+
+/* Application timeline */
+.application-timeline{padding:90px 0 100px;background:#f4f5f5;color:#0b1d33}.application-timeline-heading{text-align:center;margin-bottom:54px}.application-timeline-heading .eyebrow{margin-bottom:16px}.application-timeline-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.application-timeline-grid article{border-top:1px solid #adbbc8;padding:24px 8px 0;text-align:center}.application-timeline-date{font:500 1.45rem/1.2 var(--serif);margin:0 0 12px}.application-timeline-grid h3{font:600 .75rem/1.4 var(--sans);letter-spacing:.15em;text-transform:uppercase;margin:0 0 14px}.application-timeline-grid article>p:last-child{font-size:.95rem;line-height:1.7;max-width:330px;margin:0 auto}@media(max-width:700px){.application-timeline{padding:65px 0}.application-timeline-grid{grid-template-columns:1fr;gap:30px}.application-timeline-heading{margin-bottom:40px}}
