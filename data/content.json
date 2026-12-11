@@ -146,7 +146,7 @@
         "source_image_index": 21,
         "optimized_width": 800,
         "optimized_height": 800,
-        "file": "assets/images/ava-goldsmith.webp"
+        "file": "assets/images/ava-goldsmith-linkedin.webp"
       }
     },
     {
@@ -163,7 +163,7 @@
         "source_image_index": 15,
         "optimized_width": 800,
         "optimized_height": 800,
-        "file": "assets/images/amelia-kayi.webp"
+        "file": "assets/images/amelia-kayi-linkedin.webp"
       }
     },
     {
@@ -1799,7 +1799,7 @@
       "source_image_index": 15,
       "optimized_width": 800,
       "optimized_height": 800,
-      "file": "assets/images/amelia-kayi.webp"
+      "file": "assets/images/amelia-kayi-linkedin.webp"
     },
     {
       "name": "matthew-hunt",
@@ -1871,7 +1871,7 @@
       "source_image_index": 21,
       "optimized_width": 800,
       "optimized_height": 800,
-      "file": "assets/images/ava-goldsmith.webp"
+      "file": "assets/images/ava-goldsmith-linkedin.webp"
     },
     {
       "name": "edward-chen",
