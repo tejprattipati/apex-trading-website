@@ -258,3 +258,6 @@
 /* Separate phone header actions without squeezing the wordmark. */
 @media(max-width:760px){.site-header .menu-toggle{margin-left:clamp(8px,2.6vw,16px);gap:10px;min-height:44px}.site-header .member-signin{font-size:10px;padding:10px!important;letter-spacing:.04em}.site-header .brand-mark{width:clamp(56px,15vw,66px)}}
 @media(max-width:350px){.site-header .menu-toggle{font-size:10px;gap:7px;margin-left:8px}.site-header .member-signin{font-size:9px;padding:9px 8px!important}}
+
+/* Keep member access beside the brand when navigation is collapsed. */
+@media(max-width:1120px){.site-header .member-signin{margin-left:0!important}.site-header .menu-toggle{margin-left:auto!important}}
