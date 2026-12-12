@@ -219,3 +219,16 @@
 /* Keep the full navigation only where every item fits comfortably. */
 @media(max-width:1750px){.site-header .member-signin{margin-left:auto;flex-shrink:0}.site-header #main-nav{margin-left:0;inset-block-start:100%;max-height:calc(100dvh - 88px);overflow-y:auto}.site-header .menu-toggle{flex-shrink:0}}
 @media(max-width:760px){.site-header #main-nav{max-height:calc(100dvh - 75px)}}
+
+/* Preserve logo and contact-icon proportions as the browser changes size. */
+.site-header{gap:clamp(12px,1.4vw,24px);padding-inline:clamp(18px,2.3vw,40px)}
+.site-header .brand{min-width:0;flex-shrink:0;gap:clamp(10px,1vw,15px)}
+.site-header .brand-mark{flex:0 0 auto;width:clamp(64px,5.2vw,83px);height:auto;aspect-ratio:780/366;overflow:visible}
+.site-header .brand-mark img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;flex-shrink:0;margin:0}
+.site-header .menu-toggle svg{width:16px;height:12px;flex:0 0 16px;object-fit:contain}
+.site-header .member-signin{flex-shrink:0}
+@media(min-width:1751px){.site-header #main-nav{gap:clamp(12px,1.3vw,27px);min-width:0}.site-header #main-nav>a{flex-shrink:0;font-size:clamp(11px,.65vw,12px)}.site-header #main-nav .button{padding:clamp(10px,.7vw,12px) clamp(12px,.9vw,17px);gap:clamp(8px,.7vw,12px)}}
+.person-links{flex-wrap:wrap;gap:clamp(8px,1vw,12px)}
+.person-links a,.person-info>a.linkedin-icon{width:clamp(26px,2.1vw,30px);height:clamp(26px,2.1vw,30px);flex:0 0 auto}
+.person-links a svg,.person-info>a.linkedin-icon svg{width:clamp(21px,1.65vw,24px);height:clamp(21px,1.65vw,24px);flex-shrink:0;aspect-ratio:1}
+@media(max-width:380px){.site-header{padding-inline:14px;gap:10px}.site-header .brand-mark{width:60px}.site-header .member-signin{font-size:9px;padding:9px 8px}.site-header .menu-toggle{font-size:10px;gap:7px}}
