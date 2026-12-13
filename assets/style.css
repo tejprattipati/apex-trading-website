@@ -311,3 +311,9 @@
 }
 
 .fund-examples a[download]{justify-content:flex-start;gap:12px}.office-download-icon{width:28px;height:28px;flex:0 0 28px;display:block}
+
+/* Match the installed ATG app mark without stretching the square artwork. */
+.site-header .brand-mark{width:52px;min-width:52px;flex:0 0 52px;height:52px;aspect-ratio:1;overflow:hidden;border-radius:11px}
+.site-header .brand-mark img{width:100%;height:100%;object-fit:contain;filter:none;mix-blend-mode:normal;margin:0}
+.footer-brand img{width:72px;height:72px;object-fit:contain;border-radius:15px}
+@media(max-width:700px){.site-header .brand-mark{width:44px;min-width:44px;flex-basis:44px;height:44px;border-radius:9px}}
