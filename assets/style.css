@@ -304,3 +304,10 @@
 }
 
 @media(max-width:480px){.site-header .member-signin{margin-left:12px!important}}
+
+/* Every collapsed-menu breakpoint uses an opaque panel, including compact laptops. */
+@media(max-width:1365px){
+ .site-header #main-nav,.site-header #main-nav.open{background:#0e2034!important;opacity:1;box-shadow:0 16px 28px #07152630;border-bottom:1px solid #74849650;z-index:31;box-sizing:border-box}
+}
+
+.fund-examples a[download]{justify-content:flex-start;gap:12px}.office-download-icon{width:28px;height:28px;flex:0 0 28px;display:block}
