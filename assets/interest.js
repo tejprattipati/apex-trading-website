@@ -26,6 +26,7 @@
     clearTimeout(timer); pending = ''; button.disabled = false;
     if (result.status === 'ok') { form.reset(); status.textContent = 'You’re on the list! Check your Michigan email for a confirmation.'; }
     else if (result.status === 'saved_no_email') { form.reset(); status.textContent = 'You’re on the list, but we couldn’t send a confirmation email. Please contact ATG if you have questions.'; }
+    else if (result.status === 'not_eligible') status.textContent = 'This interest list is not collecting sophomore responses at this time. Your information has not been added to the sheet.';
     else if (result.status === 'duplicate') status.textContent = 'We recently received a submission for this uniqname. Please check your email or contact ATG.';
     else status.textContent = 'We couldn’t submit your information. Please check your entries and try again.';
   });
